@@ -1,148 +1,130 @@
-# Digest - Christian Legal Centre - 2026-12-04 08:56 UTC
-*Last 24 hours, AI-classified*
+# Digest - Christian Legal Centre - 2026-12-04 15:27 UTC
+*Last 6 hours, AI-classified*
+
+## ⭐ CHRISTIAN CONCERN IN THE NEWS (2)
+- [Parents outraged at ‘shocking’ school sex ed classes](https://news.google.com/rss/articles/CBMijgFBVV95cUxNY2dIR2ZJaE1yVFdscExiMlN3QkRsbG5JdjJUT3A1a2U3YmZmLVhSR0Q0UDUtUi1CU0xld2E3WlRNTW1BOXZCbDRsREdYMmt4Y2lZX0J1M2h4bUhGV0JOSi1BaFItalhLUUZETnBBRzh2UFRJVmVGQ2U4YWY3bW90UGxRVUJwQzh1cjlGeV93?oc=5) — *The Christian Institute*, 11:57  ·  also touches Education, Sexuality
+- [Family experts highlight risks in conversion practices Bill](https://news.google.com/rss/articles/CBMimgFBVV95cUxNN3BZUXN4TFZlclVKSFBZZWlnam1BR1B3Q1VVMVIzZ3FFWUl2UERmUnlBSGxBMWx2VnJ0T3RmSXQxRl84SE80M2wzSzA1UlB6N3VCWFNVOFI3ZjZDdnBPN04yS0QxdXBVdVBSeWc1TXVRQ1YyaWI5ZWZpZWRYRjlRYnVZNGxSclM4NTZWeEJfT2xndnl2dDJ6RkJ3?oc=5) — *The Christian Institute*, 10:57  ·  also touches Sexuality, Freedom of speech, Politics & government
 
 ## LIFE
 
-### Beginning of life (6)
-- [Northern Ireland Court Upholds Pastor's Buffer Zone Conviction](https://news.google.com/rss/articles/CBMiakFVX3lxTE1wZjFYdkplaVpZOE9pZEg3N1dQdmkyazRPVFJDbXhTcU50UUhuSGh3emZ0dkl5ZlhhQlp1bkN0eUEtQ0NsNURYYUt0Rkx6UTdpd2lpa1BRbUVrNVliUmFsRFg4X3JIei0yUWc?oc=5) — *Peradaban.id*, 00:43  ·  also touches Freedom of speech, Christian freedoms
-- ['Major wins': UK judge overturns 'buffer zone' convictions of pro-lifers](https://news.google.com/rss/articles/CBMijAFBVV95cUxNclFIQ2E2U21BaXQtSVBqaFpwR1lIWEZtY3JpWlg3WE1ONEM5cWwtS01vZ3hSeVhwUW1pVU4zYVptb2hPRjBQNTYyWUlLSU1kcHZRLWhwYlRnNHFKeGxrOXZiRnhHTkZaVjlWTHdWeENLUTBVSzBOTVdmSG1TU285RWl5TnRXeGkzWVE4SA?oc=5) — *Live Action*, Thu 22:50  ·  also touches Beginning of life, Freedom of speech, Christian freedoms
-- [UK health care sued for imposing "gay tax" on lesbian couples who need IVF to have kids](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWm55ZXk2Nnd3V200c0tISGx3eEkxMGpSUGVNMm1TOTRBU2Vjdlk0RHZ4ODBvLV9IMHdSOHcxcndjNU9xVTZ2Q2Y2MUU2ZTktTUpTSy1iRHJweHNCcDJmR3VINWdCNjM3RTBkdVg5TWdxQVVXc1JFT0RpbW5KNGVhSE1qVnNQQWFPYzF6Q2JURTRxVmdOdWpfOGpYNkF1QzAxd2dmeTdHUlN3U2ZxQk9xVkM5VXBRYlRMZm5ZdEp4OA?oc=5) — *LGBTQ Nation*, Thu 18:28  ·  also touches Sexuality
-- [UK abortions over 300,000 for first time, about 1 in 3 pregnancies now end in abortion in England and Wales](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNczdzVFh0dEFaTV9pRkl6cEhQc0dhWElveVVNdnllVzdTWnp4aF9aMm91WkI0UU5uSGU2VmJ5RU1wQnJWRTNLRy1RQWkyM1hfMXdCYjFBRXZfRVJFcExQV0VCajNZb202cU5ySzAyNlBGbmpWNXg1aHhQeER3ZzMydkI0V0N0SGtRdUNyWV8zLXNxRVFpZXpETmtlU0k5V3VzS2tyODlnaXJOUi1CQTc2VEpfYXdmOTJYanhHY0dqdUhhQk5iaWl4TW1TdFRCRWtudmRR?oc=5) — *Right To Life UK (also The Christian Institute)*, Thu 17:04  ·  also touches Beginning of life
-- [England and Wales saw record number of abortions in 2024, latest data shows](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjUlYtUEZuZTNjZU9jckZpUExDalVkZWpYRTJ4WVlkYjU4MjBoRE5ubzAxNnpjOGVKazc3SzBTMUpISnpramxtdHVaUkNUS0ZiX2ozdEJUUldtRDg?oc=5) — *BBC (also BBC News (UK), The Times, The Telegraph +4 more)*, Thu 15:56  ·  also touches Politics & government
-- [‘Devastating’ figures reveal rising numbers of abortions in Northern Ireland](https://news.google.com/rss/articles/CBMirgFBVV95cUxNb25JZm5KM01DaFNvU21ER1pqT3VVSHhTeE15eGxJQ09OZW9GQXZ3OWJTeUlscWk5WmZBZ2llbUppR1dEb3JRdzh5SWI1SDJmY3NYT0Rpc081Z0ZJQ1Mxb2hjNlNGWEo2N3RHeGRKT1Z3czFiUGRoUHZJa0t1bjVoZm9WMDR3dnVCWExWUXdYM0FuY0J5azVLb1QyWlVBV3FMVHhvUGFxSXpUajdFVFE?oc=5) — *The Christian Institute*, Thu 15:55  ·  also touches Beginning of life, Politics & government
+### Beginning of life (2)
+- ['Abortion is an economic issue not just a moral one' says academic as annual figures show terminations rising](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYk5yVm9HeEQtLWozUV95bGZieUFmQ3FuT05xNlp2QnBlcHBYdkRvTE9UN3RkcDB5blJFRlJ0a1RBdXR6TUZSNzdCb2FYeGFKTnQ3alFEUHQwa3BKUVJLZDV3VDh1UUhEQmJvTWNPUVNtVnhNSUFaMjFQOTRTUU5Td2VtS3NGRHNmWFFDdHNnMG02OEgzN2luTG9nLWc0cXd0XzlCN192X2J4ZFdVbkNfRjNMN1IxQ21HbUZhVjJ5ZGNBdldJRzFvV3lsMjB0UWhpUDhmUWlZNUFma1NfaW1Ba1J5ZkU3QQ?oc=5) — *Belfast News Letter (also LifeNews.com)*, 14:06
+- [Abortion Numbers in Britain and America Demand a Response](https://news.google.com/rss/articles/CBMimAFBVV95cUxOamFhYWdyMnVwS0wtOTZlcWJQQ2NQX0tQaXZ3cGxhQTlmUGgwZklyMW9FMlBPQXZHZDkxQ3hwaWxwaTk4QjI3eHRjd0lKSDN2QTMtSG1iVU5LSWxFNm1XZjFxOEpFRDVfNTZQUWZuenJuX0hHaHV4T0ZVLVZOVExnclU2NHpQME5sR0lHeUIwOEh0RnlhVUdORA?oc=5) — *National Review*, 11:00  ·  comment
 
-### End of life (2)
-- [MP with terminal cancer wins speech of the year for speaking against assisted suicide](https://news.google.com/rss/articles/CBMivAFBVV95cUxOaVBGeVlLanZWWVM3TGRsVzhPWUpWV1MyNEJvdFJUQlBnQTc2YWl2QTl2WDhXcDJzbGN6SE9FS2NoNzNvQ1NlbW9tZ0pLZkxyYTRnNXhmaXlMZjc0eTFQOTZNU2lwYm5IMzE0aFpQSU1FWnoyODM4cTgxam5nYVhUbnAwTnQyM3IwUndGYWw4Xy1hcVA5VWJscEpGX0IzREtLWEN3NUxlLVNUckVYWEliVUVfV3E4Mkc3ekkxNw?oc=5) — *The Christian Institute*, Thu 16:16  ·  also touches End of life, Politics & government
-- [Sarah Pickering Morphine Case Acquittal: Jeremy Mogford cleared](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnQkNzQVZ6c1NfNlVfRDl2Ym1MTEFEbl83VlEyUER1RjYzVWVudkJSUFN5REdRUHc3dEJBLUxHb2YyRWVtUzBGYmszMzQwSHhyOEww?oc=5) — *شبكة تواصل الإخبارية*, Thu 20:16
+### End of life (1)
+- [Members of UK Parliament want another bill to legalize assisted suicide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWkF5eDVoalM3Mkh6SWdrQW9TVU0yNmtDRDhOcDdfRjRGNm14ZHhRUzZVal9RaUoydUhZS3JGUUx2a1hSc3VldTNaQVVSek83TEQxSDZwbDIzNENWZ3k1aHY2MWptTE9XbmdOY2JJTm1odWVFLVBEd3FYRGZyQXluX00tSnBJcEVUME1B?oc=5) — *Live Action*, 14:50  ·  also touches Politics & government
 
 ## FAMILY
 
-### Sexuality (3)
-- [Trans conversion bill ‘risks prosecuting parents for one remark’](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWF4dU5FNEpYN0lCODk5VWpxdFJRTDBRcUNEM3k0dnpIeXFIVV9YX0hodXJHR2VxeFFobEtBUDgzLXNndmxFS1l1TUg2Qm51el9OemotVzhPQWxyVFBPSmdtc0x6US0tWmNWYXk4VTVDN3psdnI4aUgtbVJsRExNRzFDTGRBWnVJZEU4VjR6SDNtODNPTGIzMXJqNFRUSHEwb3hPa0VpaC1zREpMbXdMdA?oc=5) — *The Times (also The Telegraph, Daily Mail, GB News)*, Thu 18:43  ·  also touches Gender, Education, Freedom of speech, Politics & government
-- [MLAs hear from 'first man in the world to be prosecuted for conversion practices'](https://news.google.com/rss/articles/CBMiygFBVV95cUxQOUxPVHozclJBbS1uSWYzaC1YN2JBdG9LZmhhcDZzNXRIWTFjZ2owUUkwTF9WNXpCbmFGd2FWOTFpN2ZVczVTc200LUZadTJoVUJGYnZwQnpzQjZlemVscUlzVkRpT1E4SUVhbllyaEFWajFXWWdsTEotUDctVl9udUx5bjVEczNnbWN5MVB6V3JqdWVpdlcyTTBPSlJwWnhiYndQckgxRW1wVjlhVTZsQzZ6cW5BRzhfMjhpLTNBdWtZUjJIZmJRQWd3?oc=5) — *Belfast News Letter*, Thu 15:00  ·  also touches Sexuality, Christian freedoms, Freedom of speech, Politics & government
-- [Revealed: the failings that allowed paedophile nursery-worker Vincent Chan to abuse children | Sirin Kale](https://www.theguardian.com/news/ng-interactive/2026/dec/04/revealed-the-failings-that-allowed-paedophile-nursery-worker-vincent-chan-to-abuse-children) — *The Guardian (UK)*, 05:00  ·  comment  ·  also touches Education
+### Sexuality (1)
+- [EHRC says conversion bill needs changes to avoid criminalising parents](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XN0xhdkN6WU56Mm03ZDlla2dreFYxZTQ3S3M2M0U3TzB6aGp5djRBczhWaTJkMms2STdWbGFxMjlyVWNUSzNTMmJSY3pSaThPWnAxZkVtV2JNTHZwX0E?oc=5) — *BBC (also BBC News (Politics))*, 13:43  ·  also touches Freedom of speech, Politics & government, Secularism
 
-### Education (4)
-- [MPs Set to Debate Relationships and Sex Education Bill](https://news.google.com/rss/articles/CBMickFVX3lxTFAwUkhVQ0hrY1B2Ujh3Y05YNlJKSm0yRDl6dXNfTXJFTnRnV1l5N2Q5SGFraVZ0SEVXdnhXVE5xV1lselBwSXc5Wm5GSkh6ZVR0TUYtb2JRZG5tb1dPSDc1ZGYtMElGUm5zTWRwaEpZWkt3dw?oc=5) — *https://politicsuk.com/*, Thu 16:58  ·  also touches Sexuality, Politics & government
-- [Schools will have to teach pupils about disability rights, thanks to new national curriculum](https://news.google.com/rss/articles/CBMiygFBVV95cUxORTVhOHFuN1lCTVNmWEkwM3JHa3JvM3l2dXFxZVh5cm14TXlKRnJxckgtQVJmWlJHNmNNZF9aQVFia0dSaXdKSzZwaWg3SGwwMFByVUpjS0hUcDVldEg3TnlOeVNRX1Jyb19RMkZLSFc4N0lha0lQYjE4UWlZN09sTzJIeHZmd3lLaDIwS3U2YnZtVy1ZdnNGdmZ3VThkb1g2VmxJSXBmV09kaWtOU1FjYnFIU2pJSVc5TXFFc0k1SHlCSmtxbVEzQmhB?oc=5) — *Disability News Service*, Thu 17:22  ·  also touches Politics & government
-- [Jewish students ‘appalled’ after Edinburgh University’s top academic body votes to drop IHRA definition of antisemitism](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYU1JYjFUX1ZBcUlhRS11U0NCTDFGSm1TYmRBTnNPQnliZzBQSmxXMWY1OU1hdEF6ZnRSYzl6cFp5cXRIQUFQZ3BRWE1VWjJsM1I1VU1TbWFJSHBGLVY2OW9oZHN3R1B0cWx0Vlpwazg2Q05nR19XMW1sdnB4S3ZiYUNTV1MwVjhObG91NUNmejEtQnJsOWVUS3pJQmsxbVlVTTJsTnIzY2ktT3ZJZ2w2U2dfZVpfc2RJTlFMcnhqTzhpeFlJNlBtdnVza1lBTEtyVTBrSGtGWVRGTUFTLWtrSFpMN0dCdFlnMGlj?oc=5) — *The Jewish Chronicle*, Thu 16:31  ·  also touches Freedom of speech
-- [Sexual education in schools faces a reckoning](https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ0pCM0Z2VzFRSjZXaEgyOGtGemlLNjh6VllVTTR6bnJUdEpfMVZaMTRRNHNudGhRbnRkVGRnRkFXcWcwV0gzeGVBd2x4QnE0VzJ1cmlfaVA5Yjl2ai1rVks2SEZzYWtlMjc2WkFwSnkyRjJsWHY5X2tlTWNOSC1lcEx0QnNRV3djSVdDaHZKbTk2SWEydkVv?oc=5) — *New Statesman*, 00:05  ·  comment  ·  also touches Sexuality
+### Education (2)
+- [Ofsted urges ministers to bring in new illegal schools powers ‘as soon as possible’](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdzd3empuVWRXWmZIYWVXY2EwVVJTSUxBUGJmUWxzZEIwOXFscXd4ZGRIMWtCeGlBZ2dGc3lvV0cxOGlPYzE5NXNhMVloaGdObUhCVWhnUGhIenZhYjk2cW85NVNOSFJ0MEs3RUNPbHlQOVJPcmdVdlFVTmEyWElNUVBTUzFKWFh5ZWFZOXhrbncyZmpJaUl6VzhHSjdmOFM4cDA5ZVgyQUxSemFYSEZpX2szWTY?oc=5) — *Humanists UK*, 10:44  ·  also touches Secularism, Politics & government
+- [The takeover of ‘non-religion’ in RE curriculum](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMkVmSExQeUZPV3phQ0wwZEg3bm9jU0NJR0JPa1JHT19hY3gzODVhS1pFTy1keFpTUnVzdERWb3Y3bWpMcFlZTjMtU0RpeDlPN01EVGpJcUpKV0RJdkZEN055ZWFsVjNRM094VXlHZVlOT0hsdTVEYzZTejNMS3o0TXlUYy1IZEQwOGlF?oc=5) — *Christian Concern*, 11:03  ·  comment  ·  also touches Education, Secularism
 
 ## FREEDOM
 
-### Christian freedoms (3)
-- [UK court upholds pastor's conviction for preaching John 3:16](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWVpPU0ZaRlA2NXlEM1loLUdrV2R6cTIyM2tnb0dHVmRUZFU2czVkdmp4QVZ0ZDVxVlNMTTFnZnVVODVVNmw1WEp4UlVXYnp0c1VpdXhVc09ieERHbUczUTJPbW9FOFgyTDIzZlUweGNlQzd0S2E1V1ZlSTBwT3VTWjdON21lSEpmeDNrLUhEVWZ1VXNHYlA5TlhBdktrTDQ?oc=5) — *Christian Post*, Thu 21:25  ·  also touches Freedom of speech
-- [Charity seeks Supreme Court hearing after ruling it discriminated against social worker over religious beliefs](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVmVWbFdsY1BCWWc1aWNSRXc4UUF1cENmYU1ZREVyNGYxdU1rQmRkUUFNWFdGV1BGdnpfSzNFUk5hSkpsUEVaQ09qTmducVFSOHlrbXdPYlVWNFZqWHVZUzMtanFIaUV3WE03amk5UDkzSFdHR01NM2JJUHd2eWJyOW1XYnlMOEVyU3FQeG1xQTZ0T1dhS2lZYUIycXZQbnd2R0MtWEx2NmRxLXo2Z2N3Vm5zOFFiRGVPeFFCLVM5d25XOXMxakFOYVlGcnJtZFp4UWJ5bVVDQjU3cDdqUDVHY24xdmRvaXVf?oc=5) — *Third Sector*, Thu 17:09  ·  also touches Freedom of speech
-- [UK appeals court backs Christian denied job over marriage views](https://news.google.com/rss/articles/CBMioAFBVV95cUxORG8xU0RlWDFEXzVXRWFJc0p2LW02VFkwb2pmeGR4bUFDNnhodnFrODk4VHN2M05DclJ6YjhRSFo2VWNsWl9kclRLMjl1OHNWc0o3VzVUYVJzZGZHMEVvRUpqTS0xOGkwLW9YOTRCNXJWYnl1d3lUek13czJ6VzhERVZnSi1GdExxcnRzQmV0dEw2WEJpbUlDZ2NYWnI0ekR3?oc=5) — *www.christiandaily.com*, Thu 16:41  ·  also touches Christian freedoms, Marriage, Freedom of speech
+### Christian freedoms (2)
+- [Court: Pastor’s John 3:16 sermon violated ‘buffer zone’ law](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVhPX1dJSFB0YXhhdzJTN2hzY3RzQUhDaWo3ZTJldzQzMVZmSk5RTElFZS1BbTZmRGJCc1FKV2wtczdUWGRDdHFwZ2c5ckhqV0tpV1BrLTNNenVJeDJGbEU3cnpXVkFkM0I5RjNNVjFnLWx1MnpKQXlJRlBLWGdQUjBRY0JHeGRiUGMw?oc=5) — *The Baptist Paper*, 13:00  ·  also touches Freedom of speech, Beginning of life
+- [A victory for silent prayer, a defeat for street preaching: Britain’s battle for Christian freedom](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcW5nNHA4Qzd3T3I4Z0tuSHhzTnR0M3JyQjlMVnJOdFo0TVhYUC1SdzlsdVBXMUw4a2FJT1JyUnNsblE0NjZzbnhvTXVHa19qa0UtcmlEMlRWajhDZU1nd1FQY2lrRXZNRmZoTXpzNm5pbEM3blRld3VSY2tqQ0hjYmRrempxZnhPVjRadzREOW9GcVZncHp3WUhlcnloN1h5bnEzb0RKMHhLaEVmR2hxYmR0cmJ5T3A2akRMbG1rbFM0THZ2SnpMc2RSbWllVXhtOTc2YlJsMTB6WGFsMndKN3Bpa0poZEpp?oc=5) — *Premier Christianity Magazine*, 11:50  ·  comment  ·  also touches Freedom of speech, Beginning of life
 
-### Freedom of speech (2)
-- [Misogyny to be classified as hate crime](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U3UEVmY2tvTzJkZTBaVTFtcnQ0akdERHE0VTlNN1c5MlpESVVUbXZXZHY2OFNpcjhOcGZ3ZnNMNzlCSDdnZDVYZDh0cXo1VHdoUE1QLW1USXQ0U2xLbnpranN6Xy13NGtFQlBuWFVCcTZfeFFqakQ2WWRRbEpWTFZ6UE1DTkFpX1ZlT1JBaF9Dejg?oc=5) — *The Telegraph*, Thu 19:41  ·  also touches Politics & government
-- [Council defends abortion zones after Vance rebuke](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zdVJWTGF2dzkxVC1McE8zUUhIWjliUm1VaVpRZkMzVmN5cUk4SFdBS004T0J5bUJaUGU3R3BnWDRqY1VjQWdmYWprbng5OWpMVXVyTDBnOTE3RUE?oc=5) — *BBC (also GB News, Yahoo News Canada, Fox News +1 more)*, Thu 19:39  ·  also touches Freedom of speech, Politics & government
+### Freedom of speech (1)
+- [Linehan: I’ll be arrested if trans law is passed](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYk1nLUF0WlRVUHZQOHR5a2JXd2NDbjNjQk9URHBIdERyVmg5Tml0YnR5NVhHZnYyU1VHV2R2ZDl5OU1WdjN3QWlKbEN4eVo4NnJrUHFKVWJzaWxoSDR1b3lkZ3VCLTNSeGV0Szk4WDFGVFczckJZZElyRDR3YmJtZTc5ZXFPLTM2SVlLSWJDZS1Wc1FRLUE?oc=5) — *The Telegraph*, 14:18  ·  also touches Gender, Sexuality, Politics & government
 
 ## FOUNDATIONS
 
 ### Christian society (1)
-- [Osborne admits Christians helped derail plans to scrap Sunday trading laws](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGNrc3lUSFphRy12V1NOc3kya2o2MjhGTWdZRzg1eDRUTklBZm8xQXZvRmx1SUdNbFpBazUtWGtmcUxxeGRFazdaYWwtZHRFM0xjYXlzTERnZTRTZnNjdm5DVVhIUkxxYUVzNHkyaTU2bURLRTB6djVpUjVSV0JhZU5pNUp4ZTdxUlVkTXBNaTZLMlA1Um1iUWxHQ0RsTGYzT2ZGQjhoSlFkY282ZFE?oc=5) — *The Christian Institute*, Thu 14:50  ·  also touches Christian society, Politics & government
+- [Burnham ends ban on historic rule for prime ministers](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHdJM0ZLNjZGeGtPbUtPQXhpbXB0MVo4TUxJbGZabWVWYWFKOHcxYzlrd3JUaVNVWDU2dEpxVEdPMXlOUjB1T1VWSEFqQzBRcmNUd3M1R3JRaTZpWDBDVVdScUw5dk5mcG5PeWxWWjhzanJSVGVVVTJKVXE4Y2ktMmIwUkNQWFJuU2RtTlUwWFpaRnZXSlFLMG9uVENvSlRGQnIwYlFyUS0yUQ?oc=5) — *The Independent (also Newswav, Premier Christian News, EasternEye +4 more)*, 09:39  ·  also touches Church, Politics & government
 
-### Secularism (1)
-- [EHRC Updates Its Harassment Guidance To Reflect Extended Legal Duties On Employers](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa1E0NkNKcWRPZXJodEcxZXhsTFRyN3E5S1RCYk1YMUZMYlh1Y25nNmRTemM0bC1LS3VyMEJvSWhOR1Y4dlE5THVuc1JDU05WZVJMeGJVXzAtLVRmMkNwY3E3bTBLRXhUN3hqbHZMVWw3R2M3X0pqZjJUcmd1ZTJkaVF1RjBVNkRqS0xkNzIybDNFU25JT2lSQk5QVGhNaTVacEltZTlQdFdPeUpkSmc5bFFQNk1NcU9iZ295dFpIQ3kyRjJUdEI5RFk5eHpTa0hzbFpCbk5CRy1jN1ZOWElBaWtROWFHU0ZM?oc=5) — *Legal 500*, 08:25  ·  also touches Freedom of speech
+### Islam (5)
+- [More Than 3,000 ‘Honour-Based’ Crimes Recorded in Britain, Including Female Genital Mutilation](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb1R3bHI4YUh2d1MxcWJBd1AyVy1xZ0Z5MDdDYWVoVGk3UFEzOEZ5ZkJIdHJBbnFFZzhhT2NtaU9yMlVkRWNkOTJEaUd1V0F3cDdJQnJOdkV4emx4ZnNnWXZNR1R4U0JDR1V6VTduSHM2OTRrcU1oWDZMcGxhbzdnUjVTS3BUWWRJSERIOHlpUnRTMjFjeEl1STdKMXA0aEtiZmZHZWh2X1hiVnFXeTBjUm8yRTJVZmVaSWhZVWt5d0pBZGFfNWVGUkxCd1hrbFFa?oc=5) — *Breitbart*, 13:56  ·  also touches Marriage, Politics & government
+- [Buckinghamshire MP says grooming gang victims forgotten amid celebrity focus](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0R1QkJIT1cxNWs2R0IzMjBaUEwxSHB5UzAwQ2VIWFhOVk1CenBDbmZBUUZEYm1JTGstQUJkeFlJVDNIMFhWMUxzX2YzcG53Y1kwRkFjdy1sei02Q19tbTNjV0lwS0xfN19JX09mTFJtNW1hTzhyai16LThjN2VTc3F0ZXpuajIxY25ZRmgyczFVY1RPMFFCT2NhMkFLOVJydkc2emlOX2V3QQ?oc=5) — *Bucks Free Press*, 12:10  ·  also touches Politics & government
+- [Online Anti-Muslim Hostility and Hate in the United Kingdom](https://news.google.com/rss/articles/CBMinwFBVV95cUxPV1pKcVo4U1hKMFhlMW1mdV9PZk80RmdXRWYwOHc0OTNEUjdDa045T21VSndaWTYwVFJXLThBWVdRVWE5ZkJqMEpYZTJBVURrbEplb2dzUFpGUGRneVg5M1BQNS1wNjhQSTlyRUwtRTJqZC03MjJDc0N0akY1TGNLT2JaNVBvQ1hkRm5hVkFIeTN5NGcxY0N0SVotelZjV00?oc=5) — *Institute for Strategic Dialogue (also 5Pillars)*, 10:55  ·  also touches Freedom of speech
+- [Britain has become a soft-touch country for the growing Islamist threat](https://news.google.com/rss/articles/CBMingFBVV95cUxNdUNTYjBsbUg3X0lZaFRMbTNvcmphVGNHOUpLazBNZGdXTWhSTnhJZjA2NjFtdkJERVVPZmtXdU5EcWVTbjBIZkkzdVVXdWR0bThPTk1LWWh5aXZtbngtMmNVaVdvU01yNDgxbF9vR2FsRHcyVmRQejEyeUtvcm1UaEVlb05JQUJhTDk3QlRCWml6VDdjRE0zSTBqc1BkQQ?oc=5) — *The Telegraph*, 13:00  ·  comment  ·  also touches Politics & government
+- [The MCB’s disturbing response to the Charity Commission](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlZyaEdodUFDNE0tTUNjTEJrN0laa3FBMUtCYWJQWVliM3NSaDQ2NVRQVjBraDJVNUpleUNPa1JBMW10SklqNUMwRExvVHpwUG04S2otd09Dc3gwei0tQmw4eVZ3NnpwS1IyVlNXTHh4R1pLTGF1ZDVWQy1zZFdpLWh2aFNXVVRMVmNEc1dB?oc=5) — *The Spectator*, 11:22  ·  comment  ·  also touches Secularism
 
-### Islam (3)
-- [Grooming gang victim calls for town to be named in inquiry](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wdkV6UGpBQWxkVU4tWmRJY3VEeEZjNktWWnRERWRmbmh6YlBsVGpsTkxLc19oczd6Nzc0bXhScVd1aTd2N3lFUHlRR1VCQlU0a3UzWFBLZUliWGlGSGc?oc=5) — *BBC*, 06:14  ·  also touches Politics & government
-- [Screen splits men and women at Muslim society event at UK university](https://news.google.com/rss/articles/CBMitAFBVV95cUxOLXVPY0FmZFpueGNIQjgxZ09RUWFvbWJ4SjNnNEc2R0ZiUEdyWGk2UzMyai1tOERHaHdjVTVYREROb1hiREhyWGlKV001N0JEaDk4WDI2X3lDR3Y2RGR5TUZBVmd5cHBzSlhvS3ByMDl6N0QzRjVSX2dLaFlFc2ZoU1Jfd2dNWFp2dXppb3pRRUVaWUkwcnIwV0RTUXV5bGFZekNRQ0xlbXYzTFNhbjFCWjNnbE0?oc=5) — *Around Prague*, Thu 20:07  ·  also touches Education, Secularism
-- [UK Announces New Funding For Child Grooming Victims Amid Inquiry](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSk5iVkFQaGxlQ1VseEptV3BXdHlIVW1lNVNWcUJfUHd4TFBVQWxTeW1BYkhyR19JenNOWUkyMUJPX1RiVDJQaG1jV2tlanBrVzM5ZmJEVDNQUzNja3lpZWJZUXNDb1o4UDliUDRZRzNjMlRtYjZGU2ptbk8zVzhrM0JuaVhiSV9ZMUhIVGQ1LXRMemVxbG0tbDlnQzFpbHVZaHJKNmF30gGmAUFVX3lxTE5KTmJWQVBobGVDVWx4Sm1XcFd0eUhVbWU1U1ZxQl9Qd3hMUFVBbFN5bUFiSHJHX0l6c05ZSTIxQk9fVGJUMlBobWNXa2VqcGtXMzlmYkRUM1BTM2NreWllYllRc0NvWjhQOWJQNFlHM2MyVG1iNkZTam1uTzNXOGszQm5pWGJJX1kxSEhUZDUtdEx6ZXFsbS1sOWdDMWlsdVlocko2YXc?oc=5) — *Rediff.com*, Thu 15:40  ·  also touches Politics & government
-
-### Church (4)
-- [Archbishop of Canterbury admits giving award to Muslim cleric who praised Osama bin Laden was an 'error' and had caused 'hurt'](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZHplS1FuVnBhNzdWUmpJUlZvVFVfbHhFcG9zZ3pnN3gzZnFkQUlrbHdNcDllcEpaaGo2dEcwN1I1UTNoMUlBU1NyU1NlSVAzX1VMOFFDMG9UQWcxUXJWWXVldE9DeDVXSHNEMjJvU3prLUZJS2pZeHJVeHZjTGNIQmtRcHZmVlkwWE9qQlNHWDRfRTRNb0RtalJGS2F6SFRvSF80Q0NUdklPRk9xTDUxeW9QaWdaRE1HbGVR0gHAAUFVX3lxTE1CRkYwZ3JlR3JzVXZmVEZ1N3lZd28xd1FjTktqNGZIQWdDN1hmVk9vUy1JcEhiRHZiQXBVZmJmeUl3X09kbWpNTE5RNXlZRGVDcXR0VDVkUXFudmFQcTNySFBQcU9WdGlibjhYMzdMQWkweWpzeW5HRU91V3M4ajNqT3owbXQtWFhQSTFyRW5lWlRqYWhqRjJncjRORUdlVzctZ0xIdEVnM2d2QUpVM0NJSnhSS1pLNERYWllLaEJFMg?oc=5) — *Daily Mail*, Thu 15:04  ·  also touches Islam
-- [General Synod Digest: Parishes are struggling, Archbishop of Canterbury accepts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOHN1QUI5TWxyMTB5UW53NnNZazM0XzdmSkllSmduQ044cExVemltaHJTbUZvdWpSaXJMVFVFb0d0UXJZdmlKaUFET0FHUlI2cEFoWHc0TTVxT3ZMTjVta0MwcC1KYjg4SkR1Z24yRDQyQmxIN3dCS1NYbUFYUjgzckJYaWpiWk1ZRDRDajE1ak8yTVpfRVA3eGtWd3NsNl91UmpDNGVDQW03NVM4cmFlX1pYNDlwZ1diY1RXSVhoTGQ5UmRaSDktWU5HY0lJbVhNVEJyMGNzQQ?oc=5) — *The Church Times*, 00:24
-- [General Synod Digest: Update on safety and redress](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ28xOTNlYlFuNzdBVkFCVmlqcFNsWm51QTMyRHlMcDVIUnZuNTRpUVpFa0c5Uy14cG1wT29oVWZvbVlheDh1SEV4M3Y2dHhyeDdzRHQtMjRZQTVKVWFkUUlCMXZaLWxISGUwSndPS1NFNlJQYWtuZXo0V1Z2UHkwZjBudnlLQ0lJc2JFX0dMd3czcWR2eWdBVDdLOGcyLThUNXBiSXJxbDJzOEFMRnVwbERB?oc=5) — *The Church Times*, 00:24
-- [C of E is unfair to right-wingers, says vicar](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzhLbUFMU00xZmI0YkVHbmlsaFRCVmRsR0xFcmJHV0I2NzBVNDdvV05SNWFDNTdmbk9DOFZvQUJHQkg0Q3l0anBYZ1ZiZDN3TFJ4S0FXNlk5ZUJhY2tqeE1lNzZ0MXNwV2RiWWRGNWRZWHlpWk50bU5RcU04TW5LTEtkalh6d0h4STloN0hsQTVvQ3htbUNfMlZzM1NIcmdGeFp6MGFDcDE3N28?oc=5) — *The Church Times*, 00:19  ·  also touches Freedom of speech
-
-## POLITICS & GOVERNMENT (1)
-- [Andy Burnham was asked if he would stay Catholic as PM](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdTA2am54eHg0aGNQanQ0dlNRdFUwM1VLYlpoR3doMG0yZmQtWDFzckQxbzc2OTNCTVEtNXNCN0J5V2dOc3ozZFVuMDlfZTRFQy1CM2g1bkgwYXZvS2EzU1UybjlOeUFNVHp0ZWl6ekd5TmJ4Qk4xSnNqSFNOWFJwc0hpdVNVbWw3RkE3bVJDZlQ4VUozM1E?oc=5) — *The Times (also The Guardian, The Telegraph, Manchester Evening News)*, Thu 15:59  ·  also touches Christian society, Church
-
-## 🌍 INTERNATIONAL (2)
-- [Four people recruited for Jersey's assisted dying committee](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xdy1qd0hGRGdmdi14Z1I0dzBRZ0tfZGgteTMxWDFNWmhNNldVdklZSURnRHhod0tKY3dDV3h1YUY5RkhkZjBOWGJfWlFSZ2VncGVFYmVnYlh3TUJwN3c?oc=5) — *BBC*, 06:30  ·  End of life  ·  also touches Politics & government
-- [Pakistan’s Supreme Court upholds Christian’s death sentence for blasphemy](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaFRmWlg0SUVaeS1lczlSd3BOcG5SRFo5dFRNZFNlcy1SWnN0cUhpOXVFYmstcmtSbFNuWko4bHRmc2FueThkc2xabllGVldVeE43a1ZUaXBFb281LXVFS25CNG55TXhtc1Q4Z1VZZ0dJaGlPR25FOHhjRVp5a3NUdUYycFhTeWxNeHI1cTd5T1JVN0dtZ0ZHY2xCMENWTDMx?oc=5) — *EWTN Great Britain*, Thu 22:38  ·  Christian freedoms  ·  also touches Islam, Freedom of speech
+### Church (1)
+- [Church of England considers merging dioceses amid financial pressures](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR2Q0aEY5MzdXRFhVZEEtdzZBZkFaaUZJWW10cnJXWjl2V25qMVZHcTdTLXhfTGJRdWpMZW14eTJWMC1mRUtKM2NKb3FJV2VweUNTcmloME0wVWlBejBSaEwxckdpNFBPU0NUOHZNd1FnSnlKbVFuaENGQmtmS3RVUkViUEI4ZDZNeVdsbkZJZXBqVlV3N2xBSjA0M00welMyVTA4WWJtSXE?oc=5) — *www.christiantoday.com*, 10:35
 
 ---
 
 # 🎯 Top 5 to comment on
 
-### 1. [MLAs hear from 'first man in the world to be prosecuted for conversion practices'](https://news.google.com/rss/articles/CBMiygFBVV95cUxQOUxPVHozclJBbS1uSWYzaC1YN2JBdG9LZmhhcDZzNXRIWTFjZ2owUUkwTF9WNXpCbmFGd2FWOTFpN2ZVczVTc200LUZadTJoVUJGYnZwQnpzQjZlemVscUlzVkRpT1E4SUVhbllyaEFWajFXWWdsTEotUDctVl9udUx5bjVEczNnbWN5MVB6V3JqdWVpdlcyTTBPSlJwWnhiYndQckgxRW1wVjlhVTZsQzZ6cW5BRzhfMjhpLTNBdWtZUjJIZmJRQWd3?oc=5)
-*Sexuality · Belfast News Letter*
+### 1. [Buckinghamshire MP says grooming gang victims forgotten amid celebrity focus](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0R1QkJIT1cxNWs2R0IzMjBaUEwxSHB5UzAwQ2VIWFhOVk1CenBDbmZBUUZEYm1JTGstQUJkeFlJVDNIMFhWMUxzX2YzcG53Y1kwRkFjdy1sei02Q19tbTNjV0lwS0xfN19JX09mTFJtNW1hTzhyai16LThjN2VTc3F0ZXpuajIxY25ZRmgyczFVY1RPMFFCT2NhMkFLOVJydkc2emlOX2V3QQ?oc=5)
+*Islam · Bucks Free Press*
 
-Northern Ireland MLAs heard evidence from a man described as the first person in the world to be prosecuted under a conversion practices law. The evidence comes as politicians consider how far proposed bans could reach into prayer, pastoral care and personal testimony.
+A Buckinghamshire MP has warned that grooming gang victims are being pushed out of public attention while media and political focus turns elsewhere. The story points to victims still waiting for truth, accountability and protection.
 
-**⚖️ OUR CASE:** Matthew Grech was prosecuted in Malta for sharing his testimony of finding Christian faith and leaving a homosexual lifestyle; his case shows exactly how these laws can criminalise ordinary Christian witness.
+**⚖️ OUR CASE:** 'Sarah' was subjected to exactly this kind of abuse: kidnapped at 15, repeatedly raped by an Islamic grooming gang, forced into sharia marriages, forced to convert to Islam and forced into abortions.
 
-**Who this hits:** This affects pastors, parents, youth workers and ordinary Christians who might pray with someone, share their testimony, or talk about sexuality and faith. It also affects anyone who believes adults should be free to seek Christian help voluntarily.
+**Who this hits:** This affects girls and young women in towns where grooming gangs operated, and survivors who still feel ignored by police, councils and politicians. It also affects parents who want to know whether authorities will act before another child is harmed.
 
-**Angle:** We should say this is no longer a hypothetical warning: a real man has already been prosecuted for telling his own story. Viewers will understand why vague conversion practices bans are dangerous, and why they should ask their representatives whether prayer, preaching and consensual conversations will be protected in black and white.
+**Angle:** We should say that victims must not be forgotten once the headlines move on. Viewers will understand why labels like 'Islamophobia' must never be used to silence honest scrutiny of grooming gangs, forced conversion or sharia abuse. They can also press MPs and councils to back full local inquiries and survivor-led accountability.
 
-**Opening line:** "What if sharing your Christian testimony became a criminal offence?"
+**Opening line:** "Why are grooming gang survivors still fighting just to be heard?"
 
-**Title:** *Conversion therapy laws: Matthew Grech warns MLAs from experience*
+**Title:** *Grooming Gang Victims Must Not Be Forgotten*
 
-### 2. [Council defends abortion zones after Vance rebuke](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zdVJWTGF2dzkxVC1McE8zUUhIWjliUm1VaVpRZkMzVmN5cUk4SFdBS004T0J5bUJaUGU3R3BnWDRqY1VjQWdmYWprbng5OWpMVXVyTDBnOTE3RUE?oc=5)
-*Freedom of speech · BBC*
+### 2. [Court: Pastor’s John 3:16 sermon violated ‘buffer zone’ law](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVhPX1dJSFB0YXhhdzJTN2hzY3RzQUhDaWo3ZTJldzQzMVZmSk5RTElFZS1BbTZmRGJCc1FKV2wtczdUWGRDdHFwZ2c5ckhqV0tpV1BrLTNNenVJeDJGbEU3cnpXVkFkM0I5RjNNVjFnLWx1MnpKQXlJRlBLWGdQUjBRY0JHeGRiUGMw?oc=5)
+*Christian freedoms · The Baptist Paper*
 
-A UK council has defended abortion clinic buffer zones after criticism from US Vice President JD Vance drew international attention to Britain’s policing of prayer and pro-life speech. The controversy centres on public space restrictions around abortion clinics and whether they criminalise peaceful expression.
+A court has reportedly ruled that a pastor’s sermon including John 3:16 breached an abortion clinic buffer-zone law. The case shows how buffer zones can move beyond preventing harassment and into censoring Christian speech and prayer.
 
-**⚖️ OUR CASE:** Livia Tossici-Bolt is challenging a Bournemouth abortion clinic Public Space Protection Order that censors speech and makes prayer illegal; Stephen Green was prosecuted for holding a Bible verse sign inside an abortion clinic buffer zone.
+**⚖️ OUR CASE:** Stephen Green was prosecuted for holding a sign with a Bible verse inside an abortion clinic buffer zone, and Livia Tossici-Bolt is challenging a Bournemouth buffer zone that censors speech and prayer.
 
-**Who this hits:** This affects anyone who prays, offers help, or even stands quietly near an abortion clinic. It also matters for church members who assumed silent prayer in a public street could never be treated like wrongdoing.
+**Who this hits:** This affects anyone who might pray, read Scripture or offer help near an abortion clinic. It also affects churches and street evangelists who need to know where public Christian witness is being treated as unlawful.
 
-**Angle:** We should show that this is not about harassment, but about whether peaceful Christian witness is being driven out of public space. Viewers will learn that councils can use local orders to restrict speech and prayer, and that they can ask their councillors and MPs whether silent prayer should ever be a police matter.
+**Angle:** Our line should be that nobody should be punished for quoting the Bible peacefully in a public place. Viewers will see that buffer zones are not just about stopping intimidation; they can criminalise ordinary Christian witness. They should know their rights, document any police or council action, and challenge vague restrictions on prayer or speech.
 
-**Opening line:** "Can a council make silent prayer illegal on a public street?"
+**Opening line:** "Can quoting John 3:16 really be treated as a crime?"
 
-**Title:** *Abortion buffer zones: why Britain is being criticised worldwide*
+**Title:** *Pastor’s John 3:16 Sermon Breached Buffer Zone Law*
 
-### 3. [UK appeals court backs Christian denied job over marriage views](https://news.google.com/rss/articles/CBMioAFBVV95cUxORG8xU0RlWDFEXzVXRWFJc0p2LW02VFkwb2pmeGR4bUFDNnhodnFrODk4VHN2M05DclJ6YjhRSFo2VWNsWl9kclRLMjl1OHNWc0o3VzVUYVJzZGZHMEVvRUpqTS0xOGkwLW9YOTRCNXJWYnl1d3lUek13czJ6VzhERVZnSi1GdExxcnRzQmV0dEw2WEJpbUlDZ2NYWnI0ekR3?oc=5)
-*Christian freedoms · www.christiandaily.com*
+### 3. [EHRC says conversion bill needs changes to avoid criminalising parents](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XN0xhdkN6WU56Mm03ZDlla2dreFYxZTQ3S3M2M0U3TzB6aGp5djRBczhWaTJkMms2STdWbGFxMjlyVWNUSzNTMmJSY3pSaThPWnAxZkVtV2JNTHZwX0E?oc=5)
+*Sexuality · BBC*
 
-A UK appeals court has backed a Christian who was denied work because of his biblical views on marriage. The case highlights whether employers and professional bodies can treat orthodox Christian beliefs as a safeguarding risk or a bar to public-facing roles.
+The Equality and Human Rights Commission has warned that a proposed conversion practices bill needs changes to avoid criminalising parents. Its concern is that ordinary family conversations, prayer or pastoral care could be caught by badly drafted law.
 
-**⚖️ OUR CASE:** Felix Ngole was expelled from a social work course over Facebook posts on biblical marriage, won in the Court of Appeal, and later missed out on a job for the same beliefs.
+**⚖️ OUR CASE:** Matthew Grech was prosecuted in Malta for sharing his testimony of finding faith and leaving a homosexual lifestyle, showing how conversion-practices laws can criminalise Christian speech.
 
-**Who this hits:** This affects Christians applying for jobs in teaching, social work, counselling, healthcare or other caring professions. It is especially relevant to anyone worried that an old social media post about marriage could cost them their career.
+**Who this hits:** This affects Christian parents whose child raises questions about sexuality or gender, and pastors or youth leaders asked to pray or give biblical counsel. It could mean a private conversation at home or church is later treated as evidence of wrongdoing.
 
-**Angle:** We should say the courts are recognising that holding biblical beliefs is not the same as mistreating people. Viewers will understand that employers cannot simply blacklist Christians for believing what the Church has always taught about marriage, and that they should seek advice before accepting disciplinary threats as inevitable.
+**Angle:** We should say the EHRC has confirmed a warning Christians have been making for years: vague conversion bans threaten parents, prayer and pastoral care. Viewers will understand the difference between banning abuse, which is already unlawful, and criminalising consensual Christian counsel. They can ask their MP whether the bill protects parents, churches and free speech in clear words.
 
-**Opening line:** "Can a Christian be refused a job for believing in biblical marriage?"
+**Opening line:** "Could a parent be criminalised for a conversation at home?"
 
-**Title:** *Court backs Christian denied job over biblical marriage views*
+**Title:** *EHRC Warns Conversion Bill Could Criminalise Parents*
 
-### 4. [Grooming gang victim calls for town to be named in inquiry](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wdkV6UGpBQWxkVU4tWmRJY3VEeEZjNktWWnRERWRmbmh6YlBsVGpsTkxLc19oczd6Nzc0bXhScVd1aTd2N3lFUHlRR1VCQlU0a3UzWFBLZUliWGlGSGc?oc=5)
-*Islam · BBC*
+### 4. [Parents outraged at ‘shocking’ school sex ed classes](https://news.google.com/rss/articles/CBMijgFBVV95cUxNY2dIR2ZJaE1yVFdscExiMlN3QkRsbG5JdjJUT3A1a2U3YmZmLVhSR0Q0UDUtUi1CU0xld2E3WlRNTW1BOXZCbDRsREdYMmt4Y2lZX0J1M2h4bUhGV0JOSi1BaFItalhLUUZETnBBRzh2UFRJVmVGQ2U4YWY3bW90UGxRVUJwQzh1cjlGeV93?oc=5)
+*Christian Concern in the news · The Christian Institute*
 
-A grooming gang victim has called for her town to be named as part of the national inquiry into grooming gangs. The story raises fresh questions about whether authorities are still avoiding the local, religious and cultural factors that allowed abuse to continue.
+Parents have raised alarm over school sex education classes they describe as shocking and inappropriate. The report highlights continuing conflict over what children are taught, at what age, and whether parents are properly informed.
 
-**⚖️ OUR CASE:** 'Sarah' was groomed from the age of 15 and subjected to repeated rape, forced sharia marriages, forced conversion to Islam and eight forced abortions; her case shows why victims must not be silenced by fear of uncomfortable truths.
+**⚖️ OUR CASE:** Izzy Montague challenged her son’s primary school over LGBT teaching to children as young as five with no meaningful opt-out, and Kristie Higgs lost her job after raising concerns about relationships and sex education online.
 
-**Who this hits:** This affects survivors who want the full truth told, and parents who need to know whether police, councils and social services will act when girls are at risk. It also affects communities where officials may be tempted to protect reputations instead of children.
+**Who this hits:** This affects parents with children in primary and secondary schools who may not know what is being taught until after the lesson has happened. It also affects teachers and school staff who fear speaking up could cost them their job.
 
-**Angle:** We should argue that naming places and patterns is not prejudice; it is basic accountability. Viewers will understand why vague national language can hide local failures, and why victims must be heard even when their testimony raises difficult questions about Islam, sharia and institutional cowardice.
+**Angle:** Our line should be that parents are not a nuisance to be managed; they are the primary guardians of their children’s moral formation. Viewers will learn practical questions to ask their school: what materials are used, who provides them, can parents see them, and what is the opt-out position? They should also know that schools cannot simply hide controversial content behind vague curriculum language.
 
-**Opening line:** "Why are victims still having to fight for the truth to be named?"
+**Opening line:** "Do you know what your child’s school is teaching in sex education?"
 
-**Title:** *Grooming gangs inquiry: victims demand towns and failures are named*
+**Title:** *Parents Challenge Shocking School Sex Ed Lessons*
 
-### 5. [Trans conversion bill ‘risks prosecuting parents for one remark’](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWF4dU5FNEpYN0lCODk5VWpxdFJRTDBRcUNEM3k0dnpIeXFIVV9YX0hodXJHR2VxeFFobEtBUDgzLXNndmxFS1l1TUg2Qm51el9OemotVzhPQWxyVFBPSmdtc0x6US0tWmNWYXk4VTVDN3psdnI4aUgtbVJsRExNRzFDTGRBWnVJZEU4VjR6SDNtODNPTGIzMXJqNFRUSHEwb3hPa0VpaC1zREpMbXdMdA?oc=5)
-*Sexuality · The Times*
+### 5. [Linehan: I’ll be arrested if trans law is passed](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYk1nLUF0WlRVUHZQOHR5a2JXd2NDbjNjQk9URHBIdERyVmg5Tml0YnR5NVhHZnYyU1VHV2R2ZDl5OU1WdjN3QWlKbEN4eVo4NnJrUHFKVWJzaWxoSDR1b3lkZ3VCLTNSeGV0Szk4WDFGVFczckJZZElyRDR3YmJtZTc5ZXFPLTM2SVlLSWJDZS1Wc1FRLUE?oc=5)
+*Freedom of speech · The Telegraph*
 
-Reports say a proposed trans conversion bill could put parents at risk of prosecution for a single remark about a child’s gender identity. Critics warn that badly drafted laws could criminalise ordinary family conversations, prayer and pastoral care.
+Graham Linehan has warned that he could be arrested if a proposed trans law is passed. The story reflects wider fears that gender-critical speech could be treated as criminal or hateful rather than lawful disagreement.
 
-**⚖️ OUR CASE:** Matthew Grech was prosecuted in Malta under a conversion practices law for sharing his Christian testimony, showing how broad bans can move from targeting coercion to punishing speech.
+**⚖️ OUR CASE:** Victoria Culf was cancelled and reported to the police for saying it is harmful for children to try to change their sex, showing how gender-critical speech is already being policed.
 
-**Who this hits:** This affects parents whose child says they are transgender and who want to respond carefully, truthfully and lovingly. It also affects pastors, teachers and youth leaders who may be asked for advice by a young person or family.
+**Who this hits:** This affects parents, teachers, nurses and ordinary employees who believe biological sex is real but are unsure what they are still allowed to say. It also affects anyone posting online about women’s spaces, children and gender medicine.
 
-**Angle:** We should make the issue concrete: the question is whether a mother or father can say, 'I think you should wait,' without fearing the police. Viewers will understand the difference between banning abuse and criminalising disagreement, and they can ask MPs to protect parents, prayer and good-faith conversations explicitly.
+**Angle:** We should say that the law must protect people from threats and abuse, but not criminalise truthful speech about biological sex. Viewers will understand that this is not just about a comedian or public figure; similar pressure is already falling on ordinary people at work, school and online. They should keep records if challenged and seek advice before accepting police or employer claims that lawful speech is misconduct.
 
-**Opening line:** "Could one worried comment to your child become evidence of a crime?"
+**Opening line:** "If he can be arrested for this, what about ordinary parents?"
 
-**Title:** *Trans conversion bill: could parents be prosecuted for one remark?*
+**Title:** *Linehan Warns Trans Law Could Criminalise Speech*
 
 ---
-*Nothing significant today: Marriage, Gender*
+*Nothing significant today: Marriage, Gender, Secularism*
