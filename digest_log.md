@@ -1,3 +1,126 @@
+# Digest - Christian Legal Centre - 2026-12-22 14:42 UTC
+*Last 6 hours, AI-classified*
+
+## LIFE
+
+### End of life (1)
+- [Sponsor of the Assisted Dying Bill calls for a change in the Suicide Act](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdWpEV2RvcGpkZHdNc2xpLVV2dUdwcTZPenpZLWtQeFF4OWpncEZFajdndnRhM1V4X3RKTU56T1NjN3RNM3dXejFxSDJGbjhTVVRiR3dSTkp5QXRWUmN2LUtrRk4yZ0tWeVYtd0Q1a0JfUURwb1ZMT2lPVF90U3BldUR3U2FsYVUwbk1JVmxsT3N2UU1udDJjQg?oc=5) — *spuc.org.uk*, 10:38  ·  also touches End of life, Politics & government
+
+## FAMILY
+
+### Gender (1)
+- [Trans row: NHS GP continued prescribing sex hormones to children despite advice it 'may have harmed' them](https://news.google.com/rss/articles/CBMilwFBVV95cUxQS3B5TzMxbmNaRUd5WkdVNUZ5d2d0N3A4ZnBSbk1OZ0IzbTJyQUJQcGQ2WEEweFpJMHdRQjNqV2lRbGZ4OVY0MWVXenRuMGNRN2xQTWo2MlBLdzJFVTh3cW1BSUhqZ2xjVk0tZURKem5XTWQ3T3A5Y0stOWkxdFBWMmZfcFRENTRBLWkzbTlOZHkxU3JpY29J?oc=5) — *GB News*, 10:03  ·  also touches Education
+
+### Sexuality (2)
+- [Paedophile ex-MP Donaldson is 'skilled manipulator', review finds](https://www.bbc.co.uk/news/articles/c6rmm23eekjxo?at_medium=RSS&at_campaign=rss) — *BBC News (UK)*, 13:59  ·  also touches Politics & government
+- [Sixth man jailed for sexual abuse of Joanne Young](https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss) — *BBC News (UK) (also The Guardian (UK), Sky News (UK))*, 11:31
+
+### Education (4)
+- [PM says smartphones for young children like giving them cigarettes](https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss) — *BBC News (UK) (also The Guardian (UK))*, 11:33  ·  also touches Politics & government
+- [Keep carols in our schools](https://christianconcern.com/action/keep-carols-in-our-schools/) — *Christian Concern*, 11:23  ·  comment  ·  also touches Education, Christian society, Secularism
+- [School report: what we need to do to get better RE](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNTFaWXI4T3JTNjNfZm9TR0ZWdG1NUHZxaGM1MzFpcnI0aDlWc1REV0MtU3pNOE1fWTVZblpDNGhaU0dPdFlFTjNzWUxOcHZKdkZQUk5KdmxOWHlaclZhajhsUFZaU3hxanl1M3lfQWZLU2w2T1l4bjRISV9LS3ZVMEl5WlZ5MkhiaDVKbDRFQVJXVkpMWWFxUElkMEFvUDFkcVdWbGJuQQ?oc=5) — *The Jewish Chronicle*, 11:14  ·  comment
+- [AI is trying to teach our kids about sex — and it’s terrifying](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hSmxlNlZDWDM4TFV1eHpvVFQ2VzhSZlJmX1FuWHdfMVNLdTIxN2ZCZXVNMnMwc1QtZUY0bElxMEZfOTFMRDYxakhCMU5MVzVqdmNRSlliVXY0dkVTeDZLTTVFMVBfUW1DbUpWRS1sRjJWQmc?oc=5) — *Yahoo News UK*, 09:00  ·  comment  ·  also touches Education
+
+## FREEDOM
+
+### Freedom of speech (1)
+- [Two-tier Britain row reignites as ex-cop punished over Islam joke while antisemitic NHS consultant keeps job](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUtaWFFON2NZNnJaaXN3MXo2UldaSmp3QXhuYzhibldBNDF0azJWbmZDdk5fVlJIQjdrUmJpNExMTm42V0JjbGVfZUJwREl2RXYzUzJNVnB5Q3AzZm9GTTFMU18yNVpqSGRxU2N3a3dZUktadU1UeDNTWUZPVFNPWlg4SFZ4aXVRN1BGZ2x1STF0bjJXRFc3ZjJXNWk?oc=5) — *GB News*, 09:58  ·  also touches Islam
+
+## FOUNDATIONS
+
+### Christian society (1)
+- ['Our constitution risks dropping to bits': Bishops speak out on Burnham's House of Lords plan](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzJTZ1AtMnY5VVRPa1pnTGtXNk9raXo1S3N2aHVBNVV0aE1IMGRIVnFPUzdwRU42YXJUWjI5X0JnVHhuWWUxMF9CckQtTERDMktteTdmRE5TMnBpUm0xemxNVk1iWEFLNmxXbnlRM0o4VTlVMUpid05Jb0hCemEyYVJ3SUNWNVhHSWUtZXBYZ2k0a1pCdEw4aDBB?oc=5) — *Premier Christian News (also Premier Christianity Magazine)*, 12:02  ·  also touches Church, Politics & government
+
+### Islam (1)
+- [Imam preaches while holding RIFLE but denies it's a 'call to violence'](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlMtWnU3Y3dMbFdrZWc3TUhTUV9zY3dEV3NMLUpOcHlNZ3hkUzVxYXNuVFB3Q1ViQ2VrZWEtOTJ5WDZGT0tSY2prNEdxQ0pMOTl4STVFcjVtVjNqTlAzTGhXSzd3MzRkMUpRQlBxa3NhZWVqb3lNMGljQmtIZnR4elpIVm9zYjRRQmhXeEg3eGhjTVZEM2Nr?oc=5) — *GB News*, 11:23
+
+### Church (1)
+- [The hard right want to hijack Christmas – and Christianity. The Church of England should tell them where to go](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcU1MdTZaaXAyYkR2NXZmUWgzdVZ5eXZ3VEpVVGlJZlcyTDRFRTNOOUw0ZjdKZW1neF9TRXVrOGlpLTlRRm1MQ2dWelVLM3o3b0xnbHNJVmg5eWhlb2djZ2Z3YmtxcHRYakVjWXN6UUdJTGc4clMtOF8xVlBIOGhNaThMYl9CaWVSSER5ZU9ZTGx4RVJ1MHN6RktWVThqd0NWRXRWZThiQlBoVkdtclE2dG5hTVk?oc=5) — *The Guardian*, 12:06  ·  comment  ·  also touches Christian society
+
+---
+
+# 🎯 Top 5 to comment on
+
+### 1. [Trans row: NHS GP continued prescribing sex hormones to children despite advice it 'may have harmed' them](https://news.google.com/rss/articles/CBMilwFBVV95cUxQS3B5TzMxbmNaRUd5WkdVNUZ5d2d0N3A4ZnBSbk1OZ0IzbTJyQUJQcGQ2WEEweFpJMHdRQjNqV2lRbGZ4OVY0MWVXenRuMGNRN2xQTWo2MlBLdzJFVTh3cW1BSUhqZ2xjVk0tZURKem5XTWQ3T3A5Y0stOWkxdFBWMmZfcFRENTRBLWkzbTlOZHkxU3JpY29J?oc=5)
+*Gender · GB News*
+
+GB News reports that an NHS GP continued prescribing cross-sex hormones to children despite advice that the treatment may have harmed them. The story goes to the heart of whether post-Cass safeguards are actually being followed in practice.
+
+**⚖️ OUR CASE:** Blessing Olubanjo has challenged public celebration of the discredited Tavistock clinic; this story raises the same question of why institutions are still defending youth gender medicine after serious harm warnings.
+
+**Who this hits:** This affects parents of children struggling with gender distress, especially when schools, GPs or campaign groups push them towards medical pathways. It also affects teenagers who may be placed on life-changing drugs before they can understand the long-term consequences.
+
+**Angle:** This is not a culture-war argument; it is a child-safeguarding failure. Viewers will understand why the Cass Review matters on the ground, and why parents should ask schools and doctors what guidance they are actually following when a child says they are trans.
+
+**Opening line:** "If doctors were warned children may be harmed, why were hormones still prescribed?"
+
+**Title:** *NHS Hormone Scandal: Are Children Still Being Put at Risk?*
+
+### 2. [Two-tier Britain row reignites as ex-cop punished over Islam joke while antisemitic NHS consultant keeps job](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUtaWFFON2NZNnJaaXN3MXo2UldaSmp3QXhuYzhibldBNDF0azJWbmZDdk5fVlJIQjdrUmJpNExMTm42V0JjbGVfZUJwREl2RXYzUzJNVnB5Q3AzZm9GTTFMU18yNVpqSGRxU2N3a3dZUktadU1UeDNTWUZPVFNPWlg4SFZ4aXVRN1BGZ2x1STF0bjJXRFc3ZjJXNWk?oc=5)
+*Freedom of speech · GB News*
+
+GB News reports a contrast between an ex-police officer punished over an Islam joke and an NHS consultant who kept his job despite antisemitic comments. The story has reignited concerns that institutions apply speech rules unevenly depending on which religion or group is involved.
+
+**⚖️ OUR CASE:** Luke Salmons was forced out of the police after questioning Islam during mandatory diversity training; this story reflects the same problem of criticism of Islam being treated as uniquely punishable.
+
+**Who this hits:** This affects police officers, NHS staff, teachers and ordinary employees who worry that one careless comment or sincere question could end their career. It also affects Jewish colleagues and patients if antisemitism is treated less seriously than other forms of offence.
+
+**Angle:** We should not defend crude speech or antisemitism, but rules must be applied honestly and equally. Viewers will see how workplace speech codes can become informal blasphemy rules, and why Christians should ask whether their employer’s policies protect free expression or simply punish disfavoured views.
+
+**Opening line:** "Why is one religious offence career-ending, while antisemitism is forgiven?"
+
+**Title:** *Two-Tier Speech Rules: Islam Jokes Punished, Antisemitism Excused?*
+
+### 3. [AI is trying to teach our kids about sex — and it’s terrifying](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hSmxlNlZDWDM4TFV1eHpvVFQ2VzhSZlJmX1FuWHdfMVNLdTIxN2ZCZXVNMnMwc1QtZUY0bElxMEZfOTFMRDYxakhCMU5MVzVqdmNRSlliVXY0dkVTeDZLTTVFMVBfUW1DbUpWRS1sRjJWQmc?oc=5)
+*Education · Yahoo News UK*
+
+The article warns that AI tools are beginning to shape how children receive information about sex and relationships. That raises serious questions about what children are being told, who approved it, and whether parents even know it is happening.
+
+**⚖️ OUR CASE:** Kristie Higgs and Izzy Montague both challenged schools over relationships and sex education; this story is the next version of the same battle over who forms children’s moral understanding.
+
+**Who this hits:** This affects parents whose children use school tablets, homework apps or online learning tools without close adult supervision. A child may now get sexual advice from a chatbot before a parent or teacher knows the question was even asked.
+
+**Angle:** The issue is not whether technology can be useful, but whether schools are outsourcing moral formation to unaccountable software. Viewers will know to ask their school whether AI is used in PSHE or RSE, what filters are in place, and whether parents can see the materials and opt out where the law allows.
+
+**Opening line:** "Would you let a chatbot teach your child about sex?"
+
+**Title:** *AI Sex Education: What Are Schools Letting Children Ask?*
+
+### 4. [Sponsor of the Assisted Dying Bill calls for a change in the Suicide Act](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdWpEV2RvcGpkZHdNc2xpLVV2dUdwcTZPenpZLWtQeFF4OWpncEZFajdndnRhM1V4X3RKTU56T1NjN3RNM3dXejFxSDJGbjhTVVRiR3dSTkp5QXRWUmN2LUtrRk4yZ0tWeVYtd0Q1a0JfUURwb1ZMT2lPVF90U3BldUR3U2FsYVUwbk1JVmxsT3N2UU1udDJjQg?oc=5)
+*End of life · spuc.org.uk*
+
+SPUC reports that the sponsor of the Assisted Dying Bill has called for a change to the Suicide Act. That would move the UK further towards legal assisted suicide rather than strengthening care for the dying.
+
+**⚖️ OUR CASE:** Sudiksha Thirumalesh and Indi Gregory showed how vulnerable patients and families can already be overruled when others decide life is no longer in their best interests; assisted suicide would put that judgement into law in an even more dangerous way.
+
+**Who this hits:** This affects elderly people, disabled people, terminally ill patients and families sitting in hospital rooms or care homes discussing future treatment. If the law changes, the pressure to consider death as an option will not be theoretical for them.
+
+**Angle:** The key question is not whether suffering matters, but whether the answer is better care or state-approved suicide. Viewers will understand why a change to the Suicide Act is a major moral line, and why they should press their MP for more palliative care rather than a law that puts the vulnerable at risk.
+
+**Opening line:** "What happens when the law starts treating suicide as healthcare?"
+
+**Title:** *Assisted Suicide Push: Why Changing the Suicide Act Matters*
+
+### 5. [Imam preaches while holding RIFLE but denies it's a 'call to violence'](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlMtWnU3Y3dMbFdrZWc3TUhTUV9zY3dEV3NMLUpOcHlNZ3hkUzVxYXNuVFB3Q1ViQ2VrZWEtOTJ5WDZGT0tSY2prNEdxQ0pMOTl4STVFcjVtVjNqTlAzTGhXSzd3MzRkMUpRQlBxa3NhZWVqb3lNMGljQmtIZnR4elpIVm9zYjRRQmhXeEg3eGhjTVZEM2Nr?oc=5)
+*Islam · GB News*
+
+GB News reports that an imam preached while holding a rifle, while denying that it was a call to violence. Whatever the explanation, the incident raises obvious questions about public order, religious rhetoric and equal treatment.
+
+**⚖️ OUR CASE:** Shaun O'Sullivan was arrested after saying Christians worship a different God to Muslims, and John Steele was prosecuted after asking about the Qur'an; this story highlights the contrast between Christians punished for words and other incidents that appear to receive more caution.
+
+**Who this hits:** This affects ordinary street preachers, church leaders and anyone speaking publicly about religion. If Christian speech is policed harshly while more alarming religious displays are handled softly, people will rightly lose trust in the system.
+
+**Angle:** Religious freedom must apply to Muslims as well as Christians, but public authorities must be even-handed. Viewers will see why we oppose blasphemy rules by the back door: the state should not punish peaceful Christian criticism while hesitating over far more serious public-order concerns.
+
+**Opening line:** "Christian preachers are arrested for words—what happens when an imam preaches with a rifle?"
+
+**Title:** *Imam With Rifle: Are Religious Speech Rules Being Applied Equally?*
+
+---
+*Nothing significant today: Beginning of life, Marriage, Christian freedoms, Secularism*
+
+---
+
 # Digest - Christian Legal Centre - 2026-12-22 08:54 UTC
 *Last 24 hours, AI-classified*
 
@@ -10413,131 +10536,3 @@ The Daily Express carries an argument that debate over the migrant crisis is bei
 
 ---
 *Nothing significant today: Marriage, Sexuality, Christian freedoms, Secularism, Church*
-
----
-
-# Digest - Christian Legal Centre - 2026-10-14 12:52 UTC
-*Last 6 hours, AI-classified*
-
-## LIFE
-
-### Beginning of life (3)
-- [Abortion buffer zone preacher to appear in Court of Appeal](https://news.google.com/rss/articles/CBMi0AFBVV95cUxObFI0Ymw5YmxucjBaQ0s3b0wwOU5sWTAwcXM4YkNtYnZSUmFnZGV5aF9MYkxqTEcwTzhfdFlpMmExUWdZd2d0ZEt6TDktVGlLdHZlRXo0Q09LT29ydU1NSjJPc1I4dGhkUzc1Y3c2RDhCc3pkeUVxTC02Rml5SS13aERtc3N4bUptQlJSODhoOGpwRTRwdUVnUVdvMmRZckl6cDVwLWdsZzdBaTZJMElYeHpVbFdNeHE1SVB5dGpYbmVqU001cjMwcC13TGFvbkdW?oc=5) — *Belfast News Letter*, 12:27  ·  also touches Freedom of speech
-- [SNP de-platforms pro-life group](https://news.google.com/rss/articles/CBMidEFVX3lxTFBSeUFrTkFDZXZQdzJhNHZ6UmFHQTRRX1gxVEx2ZmRCMFFTdGNfbEp5TmIyRWFhVkszQVVxay1zbW8xdkhCeTZOX3Z1NTJPdEJ0ME5SX1dleE1senY4US1KVFRFNFNCR24zNkhSM3hfeVd1aDcy?oc=5) — *The Christian Institute*, 09:12  ·  also touches Freedom of speech, Politics & government
-- [UK government apologises for past burials of stillborn babies in mass graves](https://www.theguardian.com/uk-news/2026/oct/14/uk-government-apologises-stillborn-babies-mass-graves) — *The Guardian (UK)*, 11:42  ·  also touches Politics & government
-
-## FAMILY
-
-### Gender (1)
-- [BBC Sparks Backlash After Announcing New JK Rowling Documentary](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtQmp0ZnJPN192Qkh3aXBoMDJlMnFCTTVvNzNFQVVLbEtNZk5DZlhJY1liOFBCalFGeFhaQUY4TDdxVmp0M0FPTDdhM2dobklpdHBlY2ZkcEFZcDlQc2RSNVVvRVNPNk1CVlpBZ3VjSmdzMGNkMHdXWlBkLWwzTHM?oc=5) — *Yahoo News UK (also HuffPost UK, The National Scot, NME)*, 07:38  ·  also touches Freedom of speech
-
-### Sexuality (1)
-- [Radical ‘conversion practices’ motion set for SNP conference vote](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVR6Z2tKcGZnVENxUDAyLTVKZlgybThJN3ZfZVVyWDFybjVCQlBYMTUxdXNubEFuVzgxVTUxSFBuUVJRX3kzRVdBNThzR3ZFdzZPTktwRUxPT0tHVjFOOTVnTnNCbF9CYVZDSzVTYnN6VmFiNS1HaFo2U0VrUkVlZHVkalZoa1BkNUVUbFMyVktRczQ4WVBfQ21WclNZNFU?oc=5) — *The Christian Institute*, 11:31  ·  also touches Freedom of speech, Politics & government
-
-### Education (1)
-- [Woke madness: Top British university tells students to snub tradition to accommodate foreign pupils](https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHRuQ3JYUk43TWdITnkySEx4VDF6X2RIZHVvbnJibDRTQ3VJTUZTOEF5cTJ3a1h4NlBhRkFFS1hWajFJQm5sVC1DemxmcGY5emZwVEU5TVd6ZnFQX3RfRVl5WVM5XzhxMDM4aVV6NnNhUGhnYjBYTFh5V3B6cmEyaHU3NG1BT0VsSlpoaXBRQ0I1ZU5EVU1RT1RKNjlqTV9wamQ4?oc=5) — *GB News (also Oxford Mail)*, 07:42  ·  also touches Secularism, Freedom of speech
-
-## FREEDOM
-
-### Christian freedoms (1)
-- [The questions Britain must answer about Christian free speech](https://news.google.com/rss/articles/CBMingFBVV95cUxNSW4wVFNGbXlVajg3NkpSd3A0YTFWV2hKRmloUnlvOXNaOXZMYUk4SXNJeFBUSjR0d1I2akRqcmFWVFFDT3RkeG9yQV9xMmp5UDZTVlMxOFFvVi1wUF82ZW5GUHlsc1ZyNWYwTUV2TUhVMjQzX2dJXzJQek90eEotZmdKTEtxS1FDT29oazlxRmRGX24tdHZYb3VxMFFsdw?oc=5) — *www.christiantoday.com*, 07:04  ·  comment  ·  also touches Freedom of speech
-
-### Freedom of speech (1)
-- [Ofcom update: Monitoring X’s response to hate and terror content, and Grok investigation latest](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUVVsZzNWRXNSenEwTm91dnFidlh2TWlqVHVCcWRvVkRVZFVWZF9maVdGMDdGZEpvM1VXeDFFVmlUNDdZQ1JsazRwSnlzT2djdGpiVWJBaXlsWWtiZ24ybXdkYUc4V0JobXZMa2stTExTbm5zNUY0enczaENmU1ZxcktXLUctdTBpRGhGallHd0lyQXN1NGpxMHJMNEdNOHg0V2NkNGw4TDBLY01iNm45RURJZlUxN0plbHAxQS0yb1RfZFdYSHlBNGhhSkE5V2MtREhfZldNTWE3d2hyeFdYdUQ1ZG5xMXNsQ2k5SUNoQWs?oc=5) — *www.ofcom.org.uk (also MLex)*, 08:51
-
-## FOUNDATIONS
-
-### Christian society (2)
-- [Christian leaders mark 500 years of Tyndale’s New Testament, affirm unity around Bible](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTZaZGZRclE4anZaeTBhanRjNGlrQlhaa05fZ3l2Nm1wd0dweUtGRkxEcExwY1UwTVNodi16MEFkZ1k4Qmk3b0FKYmFZd3VKbTRYS2ZQcjFQTEhXaHp2UXp0ZGsxdlNoUFpxU2hXeEJYTEVzamZfV3pQT0RhRFhSbmZ6Q080QnFlSE5PbGVtem9FYUFDR25TelFSZ2J0OFI2cExmSkZXaUZWN2N4R0dHWktjMnhvWXVvVVl0Rg?oc=5) — *www.christiandaily.com*, 12:13  ·  also touches Church
-- [Christian beliefs increasingly unfamiliar to British public, research finds](https://news.google.com/rss/articles/CBMirwFBVV95cUxOczRySUlKSjUtbEhnd3o2TnRyMENYakNQdGVzVVNGM0NMd1hTaWVvOGlxUXYwZ3FZRGhNY2FfVWJ5UG5oTklPdEQzTXBvSDBEdkNNZUlLbmRJN1VTMkNtVWhaT2FpZmw2VWRtQ1ctYUVSWGVDd1I3TXRIYW5zU2ZRZkpzSkVFVkVTSDlhdXJ3UXdna2F0aHpzV0kyb3RqWGlSSWJCUmRoNl9LTV9zeEtB?oc=5) — *www.christiantoday.com*, 06:58
-
-### Islam (1)
-- [U.K. Launches Public Inquiry Into Killing of Two Jewish Men in Synagogue Attack](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaXhuUVBES3RKUzJON3FsMExVMDl1aGVfUjBWVWZtS3NHSl9oM0tLal9Hek40Q1NBTEJZWnpjWDVKOWRWMWVpdXdfWDQ5cHBhRF9RRm9PQ25wb2NBYjZSaDVlWDc2YWJZT3JlMGYyMm53bXlnQ3JqemJhbzJZc2phWDNhZXpDNkpKQ0t1R09rcWdDZmd0QVlITjNlMTJxZ19BM2c2RS1MSzNaMjI0ME5VVERLSHRMNFpkRk5XWW1PUXVRQzdReXJJVnYwUWE1UzJQclpiNWN0VkNUckZTYWljQ1RXdXU2dEx6RXE5cHprM0Z1a1JjNE9FUXFFdDlqRi1XbklVU1RFNlBLeFk?oc=5) — *Haaretz*, 09:47  ·  also touches Politics & government
-
-## POLITICS & GOVERNMENT (1)
-- [UK leader threatens Pakistan with visa, flight bans if it refuses to ‘take back’ child sex offender](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlJzRndKdXFXMTJ0SWJBSG14M01JTWRSM2drNWdtbkEtLWFaMGZXNUNkaTU4T1dSLWlzS3RReVhZMGxTQ01BOTVxTXRWNFlnVE5TZi1rdnpJaWhzTGNKN05UT3dfR0pqaE9ad1J2U0hRVTJTNndkbFdZWVBrbVRWOG92U1FVSUswQUh4VThhcDVqVnhIczd2VEEzSThlR2dtR3RtYjFyRVFDNDNMRGg5ekdySkdBMm52ejBr?oc=5) — *The Current*, 08:49  ·  also touches Islam
-
-## 🌍 INTERNATIONAL (1)
-- [Iranian woman, 23, sentenced to death for 'insulting the prophet' in 'blasphemous' social media post](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNVprVExMRXBtTVZIT3RBb090T1RfYlA5aGlwVG8zMlRTZTRBenNHOUlHejJHWHUzcDE5WVhuSWQzb2VSa1VIeE8tYTlvdzFXRHhXWFBNUkRpTTdIRFhBZUt3dEN6SG9NNjRpVktKY0J2WV9xV0pLYmMyaFVxMmktaXZlNA?oc=5) — *LBC*, 09:47  ·  Islam  ·  also touches Freedom of speech
-
----
-
-# 🎯 Top 5 to comment on
-
-### 1. [Abortion buffer zone preacher to appear in Court of Appeal](https://news.google.com/rss/articles/CBMi0AFBVV95cUxObFI0Ymw5YmxucjBaQ0s3b0wwOU5sWTAwcXM4YkNtYnZSUmFnZGV5aF9MYkxqTEcwTzhfdFlpMmExUWdZd2d0ZEt6TDktVGlLdHZlRXo0Q09LT29ydU1NSjJPc1I4dGhkUzc1Y3c2RDhCc3pkeUVxTC02Rml5SS13aERtc3N4bUptQlJSODhoOGpwRTRwdUVnUVdvMmRZckl6cDVwLWdsZzdBaTZJMElYeHpVbFdNeHE1SVB5dGpYbmVqU001cjMwcC13TGFvbkdW?oc=5)
-*Beginning of life · Belfast News Letter*
-
-A preacher involved in an abortion buffer zone case is due to appear in the Court of Appeal. The case raises whether peaceful Christian speech, Bible verses and prayer near abortion clinics can be treated as unlawful simply because of where they happen.
-
-**⚖️ OUR CASE:** Stephen Green was prosecuted for holding a sign with a Bible verse inside an abortion clinic buffer zone; this is the same fight over whether pro-life Christian speech is being criminalised.
-
-**Who this hits:** This affects anyone who prays, offers help or speaks peacefully near an abortion clinic. It also matters for ordinary Christians who assume quoting the Bible in public cannot become a criminal matter.
-
-**Angle:** The line is simple: women must never be harassed, but the state must not turn public streets into censorship zones. Viewers will understand what buffer zones actually do in practice, and why today’s case could shape whether silent prayer and Bible-based speech remain lawful in public places.
-
-**Opening line:** "Can quoting the Bible near an abortion clinic make you a criminal?"
-
-**Title:** *Bible Verse in a Buffer Zone: Free Speech Reaches the Court of Appeal*
-
-### 2. [Radical ‘conversion practices’ motion set for SNP conference vote](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVR6Z2tKcGZnVENxUDAyLTVKZlgybThJN3ZfZVVyWDFybjVCQlBYMTUxdXNubEFuVzgxVTUxSFBuUVJRX3kzRVdBNThzR3ZFdzZPTktwRUxPT0tHVjFOOTVnTnNCbF9CYVZDSzVTYnN6VmFiNS1HaFo2U0VrUkVlZHVkalZoa1BkNUVUbFMyVktRczQ4WVBfQ21WclNZNFU?oc=5)
-*Sexuality · The Christian Institute*
-
-An SNP conference motion is set to call for a far-reaching ban on so-called conversion practices. It is not itself a new law, but it signals renewed political pressure for legislation that could catch prayer, pastoral care and personal testimony.
-
-**⚖️ OUR CASE:** Matthew Grech was prosecuted in Malta for sharing his Christian testimony of leaving a homosexual lifestyle; his case shows how these bans can move from targeting abuse to criminalising speech.
-
-**Who this hits:** This affects pastors, youth leaders, parents and Christians who are asked for prayer or counsel by someone struggling with sexuality or gender. If laws are drafted broadly, ordinary conversations could become legally risky.
-
-**Angle:** We should oppose abuse and coercion, but reject laws that criminalise consensual Christian ministry. Viewers will learn the key question to ask politicians: does this ban protect people from force, or does it punish prayer, preaching and testimony?
-
-**Opening line:** "Could praying with someone soon be called conversion therapy?"
-
-**Title:** *SNP Conversion Therapy Motion: Could Prayer and Testimony Be Criminalised?*
-
-### 3. [UK leader threatens Pakistan with visa, flight bans if it refuses to ‘take back’ child sex offender](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlJzRndKdXFXMTJ0SWJBSG14M01JTWRSM2drNWdtbkEtLWFaMGZXNUNkaTU4T1dSLWlzS3RReVhZMGxTQ01BOTVxTXRWNFlnVE5TZi1rdnpJaWhzTGNKN05UT3dfR0pqaE9ad1J2U0hRVTJTNndkbFdZWVBrbVRWOG92U1FVSUswQUh4VThhcDVqVnhIczd2VEEzSThlR2dtR3RtYjFyRVFDNDNMRGg5ekdySkdBMm52ejBr?oc=5)
-*Politics & government · The Current*
-
-The UK government has reportedly threatened Pakistan with visa and flight restrictions if it refuses to accept the return of a child sex offender. The story puts pressure on ministers over deportation, public safety and whether foreign governments can obstruct the removal of serious offenders.
-
-**⚖️ OUR CASE:** 'Sarah' survived an Islamic grooming gang, forced sharia marriages, forced conversion and repeated rape; her case shows why victims need authorities to act decisively against child sexual exploitation and not hide behind political sensitivities.
-
-**Who this hits:** This affects victims of child sexual abuse and families who want to know dangerous offenders will not be allowed to remain in the UK after serving sentences. It also affects communities asking whether the law is actually on the side of children.
-
-**Angle:** The line is that child protection must come before diplomatic embarrassment or fears of difficult headlines. Viewers will understand the practical question to put to MPs: how many serious offenders cannot be removed, and what is being done to protect children when deportation is blocked?
-
-**Opening line:** "What happens when another country refuses to take back a child sex offender?"
-
-**Title:** *Child Sex Offender Deportation Row: Are Children Being Put First?*
-
-### 4. [BBC Sparks Backlash After Announcing New JK Rowling Documentary](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtQmp0ZnJPN192Qkh3aXBoMDJlMnFCTTVvNzNFQVVLbEtNZk5DZlhJY1liOFBCalFGeFhaQUY4TDdxVmp0M0FPTDdhM2dobklpdHBlY2ZkcEFZcDlQc2RSNVVvRVNPNk1CVlpBZ3VjSmdzMGNkMHdXWlBkLWwzTHM?oc=5)
-*Gender · Yahoo News UK*
-
-The BBC has announced a new documentary about JK Rowling, prompting backlash from critics of her views on sex and gender. The row shows how even giving airtime to gender-critical views is treated by some campaigners as unacceptable.
-
-**⚖️ OUR CASE:** Victoria Culf was cancelled and reported to police for saying it is harmful for children to try to change sex; the backlash against Rowling reflects the same pressure to silence women who defend biological reality.
-
-**Who this hits:** This affects parents, teachers and workers who worry that saying sex is real could cost them friends, reputation or employment. It also affects viewers who rely on broadcasters to cover contested issues honestly rather than avoid them.
-
-**Angle:** We should welcome serious scrutiny rather than campaigns to make certain views unsayable. Viewers will understand that the real issue is not celebrity gossip, but whether ordinary people are allowed to question gender ideology without being branded hateful.
-
-**Opening line:** "If JK Rowling cannot be discussed, what chance does an ordinary teacher have?"
-
-**Title:** *BBC JK Rowling Documentary Backlash: Why This Is About Free Speech*
-
-### 5. [Iranian woman, 23, sentenced to death for 'insulting the prophet' in 'blasphemous' social media post](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNVprVExMRXBtTVZIT3RBb090T1RfYlA5aGlwVG8zMlRTZTRBenNHOUlHejJHWHUzcDE5WVhuSWQzb2VSa1VIeE8tYTlvdzFXRHhXWFBNUkRpTTdIRFhBZUt3dEN6SG9NNjRpVktKY0J2WV9xV0pLYmMyaFVxMmktaXZlNA?oc=5)
-*Islam · LBC*
-
-A 23-year-old Iranian woman has reportedly been sentenced to death for a social media post deemed insulting to Muhammad. The case is an extreme example of blasphemy law being used to punish speech about Islam.
-
-**⚖️ OUR CASE:** John Steele was arrested and prosecuted for asking about the Qur'an's teaching on domestic violence, and Shaun O'Sullivan was arrested after saying Christians and Muslims worship a different God; their cases show why blasphemy-style policing must never take root here.
-
-**Who this hits:** This affects Christians, ex-Muslims, journalists and anyone who wants to discuss religion honestly. In Britain the danger is not a death sentence, but police, employers or regulators treating legitimate criticism of Islam as forbidden speech.
-
-**Angle:** We should be clear that no one should be threatened or abused, but no religion should be protected from criticism by law. Viewers will understand the difference between protecting Muslims from hatred and creating a blasphemy code by the back door.
-
-**Opening line:** "A woman may die for a post about Muhammad. Why should Britain care?"
-
-**Title:** *Iran Blasphemy Death Sentence: A Warning Against Policing Religious Criticism*
-
----
-*Nothing significant today: End of life, Marriage, Secularism, Church*
