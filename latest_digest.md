@@ -1,99 +1,128 @@
-# Digest - Christian Legal Centre - 2026-12-25 14:23 UTC
-*Last 6 hours, AI-classified*
+# Digest - Christian Legal Centre - 2026-12-28 08:54 UTC
+*Last 48 hours, AI-classified*
+
+## ⭐ CHRISTIAN CONCERN IN THE NEWS (1)
+- [Silent prayer convictions overturned in Bournemouth abortion buffer zone cases](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWkFQZkhoMjh2MGxMTFdRQXZWaGxQaWxZMEhveEozb0NFaUVLckYtc3F2NWtnZ2ZaUGxEYm9ERUJ5VUpjal91TE8yekllODFZVExYTzNGMEZJNWFyV2hkRE9lVURzbjZyaXp4bGlzQlFQbzRxMzVmeU1HcEpHMVZkcDlzVjNBOWJMS3RhaFdiZmlncHpKNlVRTlRHbGRMYlEwTzkwdG9ZX29nRlF3Zjlra3J0UQ?oc=5) — *Evangelical Times*, Sun 09:35  ·  also touches Beginning of life, Freedom of speech, Christian freedoms
+
+## LIFE
+
+### End of life (1)
+- [Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death](https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis) — *The Guardian (UK)*, 05:00
 
 ## FAMILY
 
-### Marriage (1)
-- [Millions of unmarried couples could be given greater legal protection under proposed changes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQalJCeWNFbmNHX2dwSkNZd2p3RUcxV2VlNVBMUWNUejIyRjliMkxaSmtZeVBDMXNBUHJ1QWFjSXY0UzZkelRtZmJlaGszTTJNOUxMZGFwZDZ2RFFqeFBaSnBQTjFERkQxZHdSX2NmNzFfdF9JQkFvMWFFaXRjOW1pZjc5czd1cG4wY0lwbHlEa2RuaC0zNF9vdE9ibXpScXVIdWNoZjctN1NUUG1MeV9nTDVOQ1VGS0UwbnlEd0FEMC03bEJzQXkzbWlPQjVOeFZ4N2prVWJFYTVaYzlhOWtHUQ?oc=5) — *Facebook*, 09:30
+### Gender (1)
+- [Saying ‘sex is binary’ could break the law, museums warned under taxpayer-funded trans guidance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmlYVFhhQjVoTWh4STVvZG5nbVBmNzg2UWp6Z2VTbkJUMUd1cW1Ub0s3a1I3NnZ4WktYRDRLQWdWVGw3V2NPTXNpdkpYYm9iUF9jN2VfVjl3M2RxWkZyUGNSZ3pkbmdCcnZlZWxrMW5sVW9RUzVHMFhybGdvOFluYzZRdjZ3UjhoTGttb09zaThZVm4xbUhWdjZrZw?oc=5) — *GB News*, Sun 00:49  ·  also touches Freedom of speech, Secularism
 
-### Gender (2)
-- [NHS funds egg-freezing for trans men ahead of women with cancer](https://news.google.com/rss/articles/CBMif0FVX3lxTFBISG1LOVNzd2VIQjdhaE5majdNbjV0LU1KN3NRSTlsd0kwc3BydVFOTVBQWmhVRXFjbDBHMURFU2RhcV9IdDFnazZCLWlIblRrd2ptRU1FOEgzWlo4UTZYX2F0bmZwRG0zX0hQdnZFYVl2OTVyaTFYUHI5d3pHM3c?oc=5) — *AOL.co.uk*, 09:58  ·  also touches Politics & government
-- [Rowan Williams Faces Backlash Over J.K. Rowling Criticism](https://news.google.com/rss/articles/CBMidkFVX3lxTE9yS3dxNXdhMlZoaDRZVDI1d1pBTXpCQzItbHRCNnpIMWVVa0tGZXNDeXREYUJGZWJmNjdCeElCSTB2ZUg5d1ZPT3k0emM2c3dnS25KdmZrRVpEeXJlZFVPdWlsWDJnNl9WT0VqbGVRbnlRUlJLNmc?oc=5) — *BeritaJejaring.co.id (also Demokratis.co.id)*, 08:40  ·  also touches Church, Freedom of speech
+## FREEDOM
+
+### Freedom of speech (1)
+- [John Cleese dares British police to arrest him after ex-officer’s conviction for mocking Islam is upheld](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYnBsT0VTN2FXV3VxWHptenNHcFFXNndXeXZNMkF5T2k4TXdKRWdKdVVVbU5WYTJjUXNhRGtnMW43QXV6cWQ0LWp4eXIxaGdHYXRjWmtwN0pXTGtncnVIVnBrTjVJOHJkWWVhZ25VNHVHZ0x0NjM1dFQxUV9YQ0lpQV9GaFpjUl82MFFhZEItcDhFNkJOanJFMkxiMTQwZHdaRG14WWxKazAzNTBVZ3E1WlNNRFFVbVlMLTJLWlA2a0RRbnhtcUHSAcsBQVVfeXFMTUppMktVTHZJX3doSkk0QjFaa1l1cHlWTWxxVzZTMGJrdjRGdkVUemZtSzRpSWsxM2ZYbEZ5ZktjVWE2SWZILUlIZmRWZUNwQVNfLU1ObjFFdldubk9uanFhbW9pZEhVYVVyUnhfVFpCbGUwMjFVQzRoMWhROFdUS0VHQy16dFAtcVNmNzR1eXNqeXAzVWlBNl9lYUNyN3lfaTVKVm1XSjhnR3hvQ2F4VXZ6R3VqNzRfTmdCOHFWcXpVbE1QYWRNaGlZUms?oc=5) — *IFN*, Sun 01:35  ·  also touches Islam
 
 ## FOUNDATIONS
 
-### Church (2)
-- [Manchester Cathedral’s ‘A Very Queer Christmas’ concert branded ‘divisive’ by clergy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2Y2YV90UnA5alBoRHRvR0lHMTc5c0paRlZIN1JiMXY2Uy1ZRnBPeElBTzBTT05OV2paUGZ2MGRGeGhnYnkwb3p3N3dMeWI4NVI1QndVcEVSb3BNelBRSTQyNXlFTjR0UEtHeEM4MlVaVUxmVnNJeVJUNkVCcjYyQjQtWlhLalZZ?oc=5) — *PinkNews*, 12:38  ·  also touches Sexuality
-- [Ignore talk of a divided country, Archbishop of Canterbury to say](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FVGstSjlDR1p2MmpwUkZNTVppLU5EdEdwanQ4bjlHMTVURXJ0djd4bVRuM3pzZ1VmT1kzYVNVc2t4WWVUaHJyOWJtaVQwWTJhLWhpYXhaWVRQekE?oc=5) — *BBC (also Yahoo News Singapore, BBC News (UK), The Times +3 more)*, 11:26  ·  also touches Christian society
+### Christian society (2)
+- [Labour’s Phillipson calls more British babies a ‘national imperative’ as births sink to a 50-year low](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGNkQjFnVnBkTlJ1Z2x5MXp6cGtvVEJLRVVWSHNVTTJ5bGl5amZJWk41ZnFuMXREb0JUSHBYUmVzZnJGUGQzTHJuSFhOQXpabklwNHdRUzRlUGVMcENkQ0JoNXdlc2N0RTE4NUhMeXgyOUwzMV9nYTd6T0sxWkZPNExsN1lQOERXRloxdnM1bFN2V3VVZnhBdE1UUldsTkdXdGQwRDg2OGVTc0lrWU1OQWNnY0JEdVBSbV8yVFdaWdIBxAFBVV95cUxNVklybzllc0xHLXVfN2QtRW9VS256bFVHQmFUX3B1MGRjU2NITlA1NTdsXzhIOV9WNEtxeGZvVnpldUlZNWZMM1BpaUNLNDMzdGhjYWZuMl90N3lxU2o5RmF4UGNreWsydjF5NVdNMjM0QW1uakszV3Jtd3ZUTXU0V25nOHg1b3cxbUFTMF9NLWd4VzBiaHpkNTZYQTdPZjhxUTRMamZ3ZWZ4X3oxLUNUMF85bU9icmlIYTBOdXhTUmxkdHhz?oc=5) — *IFN*, Sun 19:38  ·  also touches Politics & government
+- [Rowan Williams: Britain is no longer a Christian country](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTZmdlE0UU42emRmY0F1UVhPaWZPaWJLckpYRVFDQkYtZE9BS0VrUVR5U08zcU5weWdDdm03RUNvRHRZdl9MZk5NcTJ5Y3dyVU5FUGlIRkxqNzhzd0RRNFFrUTR1NEVXLVZ0d21YS0ROWks0RzUtZjludmpyR1RTWWRrZWxQMG5vREIyTUxXOV90X2VVTWRDUjR2dFQwNGhpUUE?oc=5) — *The Telegraph (also AOL.co.uk, Premier Christian News, GB News +2 more)*, Sun 07:21  ·  comment  ·  also touches Church
 
-## 🌍 INTERNATIONAL (2)
-- [Up to 50 Christians feared kidnapped as Islamist jihadists unleash deadly attack](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnN2SENPZHo5T2RERWR0MFlmRE5DN3dRcWFEbUd1WXA5ckttNzVPVTA3TGU4YlZxcXpHRXI3NmNhcFI5dUlvQ3pkQTVROUpUTENHSnBRX1IxNW5HM3ZwMTVteG9UTXVvMlJER1d5Sm1hQ2cyQUxXUE9UbWFYWG1DaExMZWphMTlZM2stZWhTN3B3bUtRMVE?oc=5) — *GB News*, 11:28  ·  Islam  ·  also touches Islam
-- [UK warns British citizens of arrest risk in Pakistan over past social media posts](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeWNBcHI2MnFZUEM5dkFySkRFdWlaVEhoRTNfWW44c0UwdDVBN0R6bjVMMDBINGRQaDhzMEloOEF0U3pIdnlvU2VISFZIZzlGV2tlUjJPNHFQRlFnR0FqTy1kZUhBbEVVbFlJcWVhR2pnMnVhYmRkUGJGTlgtaHNJTW1wejY0THZGaXhSa3lpZDFjWUJNUjRZR05Dbkpicng5aVJaTzdfNVBhN1lfak9QM1ZUV3NzeHBNS0c3QUk2NU1pWVVjNlNzYWlMd3o0dHNYSjRHLUZ5VXhibGJEcUhITjZVeHRQaVN6UmtOUTJ1Qm9KM2lwcjZ1QdIB_gFBVV95cUxQRUFFZXZvOEs2dzVjQ2ZQeUF2TGNNa09KT0RRazhycU1nM2NuRHgwZFZDalNXUzRuNUZNY2hzREJRVkhyN0g3QU9vcDBOTjBIOFZYN2w0ZngzVlczNk5FSndrT3FaTG9sbEVPNGdzbmQyU1FaanBHMVpIeXZ4TTVlYVcwZ2FGVFhPY1VXdmVYTTY3T01FUTZKcU9mY3A1OEd3eGlla0VTc0RvZE5NdV9obUEwLUh3THltZ01hZzJDNGFkUGlpeTZOOTZGSHBWMl85OFJLeHlQVVhzcUhiQTlXYWxPdUIyY2RIYXJ4Q1J4eFpUX21EOGJPV1paYlYzUQ?oc=5) — *The Economic Times*, 13:52  ·  Freedom of speech  ·  also touches Islam, Politics & government
+### Secularism (1)
+- [Secularism in 2026: The year in review](https://news.google.com/rss/articles/CBMibEFVX3lxTFBpX1ZQVndLOE9DaXU4OUltdXU2V19Db09FaTRDXzVQb1phU0pHM2NCNDVQYjl1STJQS0F2MjZudl9uWDFOc3RRRFYzUGpxc1FlRll1ZmlET0RFRGNBaGdzSmQwWVR4OEJ0RVhLZA?oc=5) — *National Secular Society*, Sun 11:17  ·  comment  ·  also touches Christian society, Freedom of speech
+
+### Islam (4)
+- [Police officers in England invited to observe Ramadan fast in solidarity](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVDhrYU0wTEMtczFjakE0Z200azhOY2NBV09WY1Z3WS1PN2FqdFhTWC1Tekg4cVNNcWM3X0FNT1dPalMwdWJJRUZNbnV3YWFHdGZrU2dYVFRyQi1STThhVG5GbWZJaFZKVmczMVJ5bnJ2VVM3SE5UQWh6UHJ5ZmN1NGZ3Z0l2cnB1X1dPblBhMFdnbTNub1laSjNnMk1UMXExMFlTTjNJdGNlTnJ4dEFyWDFzTQ?oc=5) — *СПЖ*, Sun 01:56  ·  also touches Secularism
+- [What Britain refuses to face about Islam](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTDhDc3pZTUVBSmoyaXpVYXpfbkc1S0xmNHE0dmJ0Znd4UVF6T3R1SV95NHNCZ2tKMVBrRElkZ2tHZEN1czBhSS1mTmJmQjM3djlBcml5aE1wTnl3TGlqRGhaNlA5anF5MU9XVl9sdkJrUHprc0dTZlFCWkFrNWZxUE93UQ?oc=5) — *Spiked*, 01:03  ·  comment  ·  also touches Christian society, Freedom of speech
+- [Peter Bleksley: Undercover Cop Exposes Britain's Biggest Cover-Up](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXZkblVaVi0xNFNuT1drZkM0TXMyOGNLN0ctSm85U1NlM05aWExBX3lFckJ1ZUJta0FXcFBVNGtNQzFpZFJuSGx4WjRQcVk5ZlZfZDQzV2FaVWtPM21wTlBQLTM0U1E1bEMyUUZVVEpheVFhY1lxd215Y3lwMGt0dVNBbEdPTjNSY0I1Q3BhMUJyS0U2Z2FLMXlsUG5XRWhjZldXbnJfZUM?oc=5) — *Daily Express*, Sun 10:40  ·  comment  ·  also touches Freedom of speech, Politics & government
+- [Britain's biggest problem isn't Islamophobia it's the growing menace of Islamophilia, writes Brendan O'Neill](https://news.google.com/rss/articles/CBMivAFBVV95cUxORjMzWjNvTjZGWGlaUEVBcnhEdGNFU0pnaFQtZTNaYXRaZXo2OXN2dEE3ZVpPdE5IU1lxZ3MzX3VJY1FUR2Z0Ull5YkxLcEswdTYtcHJxSFp5VGJQek5VT2tDWUxUNFF0WXRIZjAyaVRMWXo4RGp1RWo1cjZnQTBsVC1aeWVNOGNGUzNmdXYxZXg4RkhBU3FEeDVyWDEwRUFfZ3VqZjRrUjhkTmJtbm9nNmFYMTJMdW1Ed2tfXw?oc=5) — *GB News*, Sun 09:38  ·  comment  ·  also touches Secularism, Freedom of speech, Christian society
+
+### Church (6)
+- [‘It seems like the tail is wagging the dog’: Former Presbyterian Church staff left in limbo over NDAs and safeguarding review](https://news.google.com/rss/articles/CBMiogJBVV95cUxOWUUtdUdxVXdfZ21ETFExVG53QlBMY0JUQTBucHkxVkRtcWxpTXJ0SlZGUFd1MFN1aUhyeTR4MDNjVHF0ZC1IeDJQV3otRUJscW1mNm13Y3dla2tzcTltaU1FWXZMdm5yYm5qeXl3bjcyb1B0VFloUHR1N2cteWNqRHFsdm1lbFFwYnFhS0JZTU4tSlRIdzNuemFoZjJNMld1SW1tN0ZUb3p4MTdxdGlfOGRHaEhjaFF4SmJvQXVBNmFIRnJvcXloXzdOOUltV2hjeVVRcTkzUzM0Uk1OMEVhbmljNkxJOVB3UndSZVRvd2x3T29xa0hBTzNOV0xfUy1iWGE0Q0t4aTRadElNdC1jOEJBWkRONmx0ODZHVHlzUkRyQQ?oc=5) — *Belfast Telegraph*, Sun 07:00
+- [Searches for CofE Christmas services double as parishes share more events](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNWxFdGlPcHZwd0FZY3N4NFRMM2tUOWRFRE9Ia2daU1ZaZE1nRmluczhiWmdBVzRnZnAtekhTRDdwbVdwYURRMDNfMFp6S0dXZ0Nsb2dzR1E0VGI0NWp0YllpYjFKTkNnd3loZFJvRW9XV3ZuZmRqTVdsMmZYNVpEbG50cmxKQUZPXzREZUpPaG1YN3VwbEVaYm9yazc3ZkJOeDZ0TERfUnRGdGFMdkQwQ2E0LXl4aXlseUw4?oc=5) — *Premier Christian News*, Sun 11:11  ·  also touches Christian society
+- [Church of England in turmoil as 10 bishop positions remain unfilled](https://news.google.com/rss/articles/CBMipwFBVV95cUxQM2VXYzVLR29kd3VrYkFpTHFhYm55Q1BYYWphaWFZcmNVS21FbzduY01rdWVDSTBLc3lTZ1NFQUJpSlo1elZLNl9pZVRJWHlRUDBUSzJiVEhTaUliS2MySldubERuU1BQVjNWaTJ1WEd5Q1pLbS1ITGh5aGhPamRnS2tnVjl1c012TXc5dVFWQVF2bXRQZUg1SVdsYmhIWE4yX2pfd2Jicw?oc=5) — *Business News Nigeria (also cedarnews.net)*, Sun 07:20
+- [Catholics ready to welcome Pope amid ‘plans for state visit’](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNXlSbmJJYjByc0xnUHBxSTh5SnhFaHU1S0lxZHpHcnJNQS1PeXZCVk1WRnRseVdRRWJOeXdub0RocWN1WlUtNzQ4ZUtCeDBVOVVqVVUyUHF6NVJ3U3Fuenp5UjE4Z2hkYm5BQ3lrZDliQlBpdHM0RlZyekc1VVRaRnBVNHoxQmRHY2ZYRDR2ZjlsNU9uVmo5MUZiVy1CQWN0dGc?oc=5) — *The Telegraph (also AOL.com, Daily Express, The Mirror +4 more)*, Sun 01:08  ·  also touches Christian society
+- [Overseas Permission to Officiate: is it fit for purpose?](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSU80SWVacWNSYnNva1luaWZfTVo3THB5eFJjOFE5YWxMdmVBY2thbGhaVHN6Z040a09LZGpHa01STmJNM0VaYnB1cFA2dFpvb0dGSFRtZnhjTjhYVThwa3pIZ3lzQ25VWlB3c2lvUFZvZTZTcTliYU1jZmNYeHRlTEh0SDZVYXpNbUJmMXBZTmc?oc=5) — *Anglican Ink*, 03:25  ·  comment
+- ['Let us tell a different story': Archbishop of Canterbury rejects talk of divided society in Christmas sermon](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdFJNOEczam5lY0JIYmVnODhiWnFTTzY5dzNNYmc2cXZsTVRqVVNnQXgyaHBxdWhyRERUb0szVUFQYW1HcUk1QXBpWXZGTy1EX2o3akNpZkFQRy1pVWNyTVBtc3Jjc1AwUTBBcGN1UzJvbWlibTVpUkZ6ak1CaFBQZ3d1eXJxQTRBYkJfbmkzWHBsY0NVVjNFV1M5UTFBMGM3VktqaC10RDVsTHZCWmJ4Q1UzSVNreTdtaFNFdEs0SUVSQWZyNWlYY0Z3bXhWMVQ2bDBOX2ZvbThKeElFOUl3R090RUljR1k?oc=5) — *Premier Christian News*, Sun 11:09  ·  comment  ·  also touches Christian society
+
+## 🌍 INTERNATIONAL (1)
+- [Austria urged to investigate assisted suicide surge after death of 22-year-old](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVFpzUnZwNGN2QWV6cDJuS2hEUVhNOERpeEVRN2VLUjFVNTdFZU83TkFkRGMwcGFzWEIxYzZBR19UUER6ekVHaVNqd2hfS1d5eDFhQUd2ZHVOV2ZTSkJ4MDVNMTBSWTdqeVVaLXpLTmZkME84c1RQZ1lJMVJzWmx5MDRXaDB0NkJtZnotRU1YWjFuTTZrTDJ5R0dXTkl3MFNiTmFBVjlUay1qcWdBa1JrYml2eVN0WDg?oc=5) — *The Catholic Herald*, Sun 06:00  ·  End of life
 
 ---
 
 # 🎯 Top 5 to comment on
 
-### 1. [NHS funds egg-freezing for trans men ahead of women with cancer](https://news.google.com/rss/articles/CBMif0FVX3lxTFBISG1LOVNzd2VIQjdhaE5majdNbjV0LU1KN3NRSTlsd0kwc3BydVFOTVBQWmhVRXFjbDBHMURFU2RhcV9IdDFnazZCLWlIblRrd2ptRU1FOEgzWlo4UTZYX2F0bmZwRG0zX0hQdnZFYVl2OTVyaTFYUHI5d3pHM3c?oc=5)
-*Gender · AOL.co.uk*
+### 1. [Silent prayer convictions overturned in Bournemouth abortion buffer zone cases](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWkFQZkhoMjh2MGxMTFdRQXZWaGxQaWxZMEhveEozb0NFaUVLckYtc3F2NWtnZ2ZaUGxEYm9ERUJ5VUpjal91TE8yekllODFZVExYTzNGMEZJNWFyV2hkRE9lVURzbjZyaXp4bGlzQlFQbzRxMzVmeU1HcEpHMVZkcDlzVjNBOWJMS3RhaFdiZmlncHpKNlVRTlRHbGRMYlEwTzkwdG9ZX29nRlF3Zjlra3J0UQ?oc=5)
+*Christian Concern in the news · Evangelical Times*
 
-The NHS is reported to be funding egg-freezing for trans-identifying females while women needing fertility preservation because of cancer treatment are being placed behind them. The story raises serious questions about clinical priorities, women’s healthcare and the influence of gender ideology inside the NHS.
+Convictions linked to silent prayer inside Bournemouth’s abortion buffer zone have been overturned. The cases raise the immediate question of whether councils and police can keep treating quiet prayer or peaceful witness near clinics as a criminal matter.
 
-**⚖️ OUR CASE:** The Darlington Nurses challenged an NHS trust over women’s privacy and safety when a biological male was placed in their changing room; this is another example of NHS policy being reshaped around gender identity at women’s expense.
+**⚖️ OUR CASE:** Livia Tossici-Bolt is challenging the Bournemouth Public Space Protection Order that censors speech and prayer outside an abortion clinic; Stephen Green was also prosecuted for holding a Bible verse sign inside an abortion buffer zone.
 
-**Who this hits:** This affects women facing cancer treatment who may have only a narrow window to preserve fertility before chemotherapy or other treatment begins. It also affects families who expect NHS decisions to be based on medical need, not ideological categories.
+**Who this hits:** This affects anyone who prays, offers help, or even stands quietly near an abortion clinic. It also affects local Christians who may not realise that a council order can turn ordinary peaceful witness into a police matter.
 
-**Angle:** We should ask why women with cancer are being made to compete with gender-identity priorities in a stretched health service. Viewers will understand how abstract arguments about gender ideology can quickly become concrete decisions about whose treatment comes first, and they can ask their NHS trust or MP what fertility-preservation criteria are being used locally.
+**Angle:** We should say this is a welcome sign that the courts can still recognise basic freedoms, but the deeper problem remains: buffer zones are being used to punish thought, prayer and compassionate offers of help. Viewers will understand what these orders can actually criminalise, and why Christians should ask their council and MP whether silent prayer is being treated as unlawful in their area.
 
-**Opening line:** "Why are cancer patients being put behind gender-identity treatment?"
+**Opening line:** "Could praying silently near a clinic still get you a criminal record?"
 
-**Title:** *NHS Egg-Freezing Row: Are Women With Cancer Being Pushed Back?*
+**Title:** *Silent Prayer Convictions Overturned: What Happens Next?*
 
-### 2. [Manchester Cathedral’s ‘A Very Queer Christmas’ concert branded ‘divisive’ by clergy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2Y2YV90UnA5alBoRHRvR0lHMTc5c0paRlZIN1JiMXY2Uy1ZRnBPeElBTzBTT05OV2paUGZ2MGRGeGhnYnkwb3p3N3dMeWI4NVI1QndVcEVSb3BNelBRSTQyNXlFTjR0UEtHeEM4MlVaVUxmVnNJeVJUNkVCcjYyQjQtWlhLalZZ?oc=5)
-*Church · PinkNews*
+### 2. [Peter Bleksley: Undercover Cop Exposes Britain's Biggest Cover-Up](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXZkblVaVi0xNFNuT1drZkM0TXMyOGNLN0ctSm85U1NlM05aWExBX3lFckJ1ZUJta0FXcFBVNGtNQzFpZFJuSGx4WjRQcVk5ZlZfZDQzV2FaVWtPM21wTlBQLTM0U1E1bEMyUUZVVEpheVFhY1lxd215Y3lwMGt0dVNBbEdPTjNSY0I1Q3BhMUJyS0U2Z2FLMXlsUG5XRWhjZldXbnJfZUM?oc=5)
+*Islam · Daily Express*
 
-Manchester Cathedral’s planned ‘A Very Queer Christmas’ concert has been criticised by clergy as divisive. The row is about whether a cathedral should be promoting an LGBT-themed Christmas event in a place set apart for Christian worship and witness.
+Former undercover detective Peter Bleksley has used a Daily Express interview to argue that Britain still has not faced the truth about grooming gangs and institutional failures. The story presents the abuse scandal not as isolated offending, but as a long-running failure of police, councils and political leaders.
 
-**⚖️ OUR CASE:** Glawdys Leger faces the loss of her teaching career after refusing to teach LGBTQI lessons in a Church of England school; both stories show Church of England institutions embracing sexual ideology while faithful Christians are pressured to conform.
+**⚖️ OUR CASE:** 'Sarah' was groomed, raped, forced into sharia marriages, forcibly converted to Islam and subjected to forced abortions; her story shows exactly what is hidden when grooming-gang victims are silenced or dismissed.
 
-**Who this hits:** This affects ordinary Anglicans and other Christians who want their churches and cathedrals to proclaim Christ clearly at Christmas. It also affects parents and grandparents wondering whether church institutions will uphold Christian teaching or simply echo the culture.
+**Who this hits:** This affects girls in towns where authorities still fear naming patterns of abuse, and parents who need schools, police and social services to act before a child disappears into exploitation. It also affects survivors who are still waiting for officials to admit what happened to them.
 
-**Angle:** Our line is not that Christians should be unwelcoming, but that a cathedral should not turn Christmas into a platform for an ideology at odds with biblical teaching. Viewers will see why this matters beyond one concert: it is about whether the Church of England still has confidence in its own message.
+**Angle:** Our line is that compassion for victims must come before fear of being called racist or Islamophobic. Viewers will see why vague language about ‘exploitation’ is not enough when it hides forced conversion, sharia coercion and organised abuse; they can also press local police and councils to say how they are identifying and protecting at-risk girls now.
 
-**Opening line:** "What happens when a cathedral makes Christmas about queer identity?"
+**Opening line:** "Why did girls like Sarah have to shout before Britain listened?"
 
-**Title:** *Manchester Cathedral’s ‘Queer Christmas’ Row: What Is the Church For?*
+**Title:** *Britain’s Grooming Gang Cover-Up: Survivors Must Come First*
 
-### 3. [UK warns British citizens of arrest risk in Pakistan over past social media posts](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeWNBcHI2MnFZUEM5dkFySkRFdWlaVEhoRTNfWW44c0UwdDVBN0R6bjVMMDBINGRQaDhzMEloOEF0U3pIdnlvU2VISFZIZzlGV2tlUjJPNHFQRlFnR0FqTy1kZUhBbEVVbFlJcWVhR2pnMnVhYmRkUGJGTlgtaHNJTW1wejY0THZGaXhSa3lpZDFjWUJNUjRZR05Dbkpicng5aVJaTzdfNVBhN1lfak9QM1ZUV3NzeHBNS0c3QUk2NU1pWVVjNlNzYWlMd3o0dHNYSjRHLUZ5VXhibGJEcUhITjZVeHRQaVN6UmtOUTJ1Qm9KM2lwcjZ1QdIB_gFBVV95cUxQRUFFZXZvOEs2dzVjQ2ZQeUF2TGNNa09KT0RRazhycU1nM2NuRHgwZFZDalNXUzRuNUZNY2hzREJRVkhyN0g3QU9vcDBOTjBIOFZYN2w0ZngzVlczNk5FSndrT3FaTG9sbEVPNGdzbmQyU1FaanBHMVpIeXZ4TTVlYVcwZ2FGVFhPY1VXdmVYTTY3T01FUTZKcU9mY3A1OEd3eGlla0VTc0RvZE5NdV9obUEwLUh3THltZ01hZzJDNGFkUGlpeTZOOTZGSHBWMl85OFJLeHlQVVhzcUhiQTlXYWxPdUIyY2RIYXJ4Q1J4eFpUX21EOGJPV1paYlYzUQ?oc=5)
-*Freedom of speech · The Economic Times*
+### 3. [John Cleese dares British police to arrest him after ex-officer’s conviction for mocking Islam is upheld](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYnBsT0VTN2FXV3VxWHptenNHcFFXNndXeXZNMkF5T2k4TXdKRWdKdVVVbU5WYTJjUXNhRGtnMW43QXV6cWQ0LWp4eXIxaGdHYXRjWmtwN0pXTGtncnVIVnBrTjVJOHJkWWVhZ25VNHVHZ0x0NjM1dFQxUV9YQ0lpQV9GaFpjUl82MFFhZEItcDhFNkJOanJFMkxiMTQwZHdaRG14WWxKazAzNTBVZ3E1WlNNRFFVbVlMLTJLWlA2a0RRbnhtcUHSAcsBQVVfeXFMTUppMktVTHZJX3doSkk0QjFaa1l1cHlWTWxxVzZTMGJrdjRGdkVUemZtSzRpSWsxM2ZYbEZ5ZktjVWE2SWZILUlIZmRWZUNwQVNfLU1ObjFFdldubk9uanFhbW9pZEhVYVVyUnhfVFpCbGUwMjFVQzRoMWhROFdUS0VHQy16dFAtcVNmNzR1eXNqeXAzVWlBNl9lYUNyN3lfaTVKVm1XSjhnR3hvQ2F4VXZ6R3VqNzRfTmdCOHFWcXpVbE1QYWRNaGlZUms?oc=5)
+*Freedom of speech · IFN*
 
-The UK has warned British citizens that they could face arrest in Pakistan over past social media posts. The warning appears to include online speech made before travel, raising concerns about blasphemy-style policing and retrospective punishment for expression.
+John Cleese has challenged British police after a former officer’s conviction for mocking Islam was upheld. The story has become a national free-speech row about whether criticism or mockery of a religion is now being treated as criminal.
 
-**⚖️ OUR CASE:** Anthony Stevens was arrested in front of his family over tweets defending free speech, and John Steele was arrested and prosecuted after asking about the Qur’an; our cases show how quickly controversial online or religious speech can become a policing matter.
+**⚖️ OUR CASE:** John Steele was arrested and prosecuted after asking about the Qur’an’s teaching on domestic violence; Shaun O’Sullivan was arrested after saying Christians and Muslims worship a different God.
 
-**Who this hits:** This affects British Christians, ex-Muslims, journalists and ordinary social media users with family or work links to Pakistan. A post made years ago in the UK could become a risk at the airport or during a visit.
+**Who this hits:** This affects street preachers, teachers, councillors and ordinary social media users who discuss Islam or religious belief in public. It also affects Christians at work who wonder whether one comment about theology could become a police matter.
 
-**Angle:** We should frame this as a warning about blasphemy codes and the export of speech control. Viewers will understand that free speech is not just a domestic issue: what they post online can be treated very differently in countries where criticism of religion, especially Islam, is criminalised.
+**Angle:** We should frame this as blasphemy law returning through public-order and hate-speech enforcement. Viewers will understand the difference between protecting Muslims from threats, which is right, and protecting Islam from criticism, which is dangerous; they will also know to seek advice quickly if police contact them over lawful religious speech.
 
-**Opening line:** "Could an old Facebook post get you arrested abroad?"
+**Opening line:** "Is mocking a religion now a police matter in Britain?"
 
-**Title:** *UK Warns Britons: Old Social Media Posts Could Lead To Arrest In Pakistan*
+**Title:** *John Cleese, Islam and the Return of Blasphemy Law*
 
-### 4. [Millions of unmarried couples could be given greater legal protection under proposed changes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQalJCeWNFbmNHX2dwSkNZd2p3RUcxV2VlNVBMUWNUejIyRjliMkxaSmtZeVBDMXNBUHJ1QWFjSXY0UzZkelRtZmJlaGszTTJNOUxMZGFwZDZ2RFFqeFBaSnBQTjFERkQxZHdSX2NmNzFfdF9JQkFvMWFFaXRjOW1pZjc5czd1cG4wY0lwbHlEa2RuaC0zNF9vdE9ibXpScXVIdWNoZjctN1NUUG1MeV9nTDVOQ1VGS0UwbnlEd0FEMC03bEJzQXkzbWlPQjVOeFZ4N2prVWJFYTVaYzlhOWtHUQ?oc=5)
-*Marriage · Facebook*
+### 4. [Saying ‘sex is binary’ could break the law, museums warned under taxpayer-funded trans guidance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmlYVFhhQjVoTWh4STVvZG5nbVBmNzg2UWp6Z2VTbkJUMUd1cW1Ub0s3a1I3NnZ4WktYRDRLQWdWVGw3V2NPTXNpdkpYYm9iUF9jN2VfVjl3M2RxWkZyUGNSZ3pkbmdCcnZlZWxrMW5sVW9RUzVHMFhybGdvOFluYzZRdjZ3UjhoTGttb09zaThZVm4xbUhWdjZrZw?oc=5)
+*Gender · GB News*
 
-Millions of cohabiting couples could receive greater legal protection under proposed changes being reported. The reforms would potentially alter the legal consequences of living together without marrying, especially when relationships break down or one partner dies.
+GB News reports that taxpayer-funded trans guidance for museums warns that saying ‘sex is binary’ could breach the law. The guidance appears to pressure public cultural bodies to treat ordinary statements about biological sex as potentially unlawful.
 
-**Who this hits:** This affects unmarried couples who assume they already have ‘common law marriage’ rights, and married couples who wonder whether the law is steadily removing the distinct status of marriage. It also affects parents trying to explain to children why marriage is different from simply living together.
+**⚖️ OUR CASE:** Victoria Culf was cancelled and reported to police for saying it is harmful for children to try to change their sex; the Darlington Nurses faced pressure after objecting to sharing a changing room with a biological male.
 
-**Angle:** We should be clear that hardship after separation or bereavement is real, but the answer should not be to blur marriage until it means less and less in law. Viewers will gain a practical reminder: cohabiting couples do not automatically have the same rights as married couples, and Christians should ask whether proposed reforms protect people without undermining marriage.
+**Who this hits:** This affects museum staff, teachers taking school trips, parents, and children who may be taught that basic biological facts are unsafe to say. It also affects employees in public institutions who fear that stating the obvious about male and female could cost them their job.
 
-**Opening line:** "Is the law about to make cohabitation more like marriage?"
+**Angle:** Our line is that taxpayer-funded bodies should not be spreading legal fear around biological reality, especially after the Supreme Court judgment on sex. Viewers will understand how activist guidance can shape what children hear in public institutions, and they can ask museums, schools and councils whether their policies comply with the law on biological sex.
 
-**Title:** *Cohabitation Law Reform: Protection For Couples Or Another Blow To Marriage?*
+**Opening line:** "Could a museum be punished for saying humans are male or female?"
 
-### 5. [Up to 50 Christians feared kidnapped as Islamist jihadists unleash deadly attack](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnN2SENPZHo5T2RERWR0MFlmRE5DN3dRcWFEbUd1WXA5ckttNzVPVTA3TGU4YlZxcXpHRXI3NmNhcFI5dUlvQ3pkQTVROUpUTENHSnBRX1IxNW5HM3ZwMTVteG9UTXVvMlJER1d5Sm1hQ2cyQUxXUE9UbWFYWG1DaExMZWphMTlZM2stZWhTN3B3bUtRMVE?oc=5)
-*Islam · GB News*
+**Title:** *Taxpayer-Funded Trans Guidance Warns Museums Over ‘Sex Is Binary’*
 
-Up to 50 Christians are feared to have been kidnapped after an Islamist jihadist attack, according to reports. The story is another reminder of the violent persecution faced by Christians in parts of the world where Islamist militancy operates.
+### 5. [Police officers in England invited to observe Ramadan fast in solidarity](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVDhrYU0wTEMtczFjakE0Z200azhOY2NBV09WY1Z3WS1PN2FqdFhTWC1Tekg4cVNNcWM3X0FNT1dPalMwdWJJRUZNbnV3YWFHdGZrU2dYVFRyQi1STThhVG5GbWZJaFZKVmczMVJ5bnJ2VVM3SE5UQWh6UHJ5ZmN1NGZ3Z0l2cnB1X1dPblBhMFdnbTNub1laSjNnMk1UMXExMFlTTjNJdGNlTnJ4dEFyWDFzTQ?oc=5)
+*Islam · СПЖ*
 
-**Who this hits:** This affects Christian families whose loved ones may now be missing, enslaved, ransomed or killed. It also affects churches in the UK who pray for persecuted believers but may not realise how severe and immediate the danger is.
+Police officers in England have reportedly been invited to observe the Ramadan fast in solidarity with Muslim colleagues or communities. The invitation is not the same as compulsion, but it raises questions about how police forces handle religion, diversity and viewpoint neutrality.
 
-**Angle:** Our response should name the victims as Christians and name the ideology behind the attack without euphemism. Viewers will understand that persecution is not an abstract global concern: brothers and sisters in Christ are being targeted now, and UK Christians can pray, raise awareness and press MPs to take religious persecution seriously in foreign policy.
+**⚖️ OUR CASE:** Luke Salmons was a police community support officer who was suspended and forced to resign after questioning Islam during mandatory diversity training.
 
-**Opening line:** "Up to 50 Christians may have been kidnapped. Why is this not front-page news?"
+**Who this hits:** This affects Christian and other non-Muslim officers who may feel pressure to take part in religiously framed workplace initiatives. It also matters to the public if police forces encourage affirmation of Islam while treating criticism or questions about Islam as misconduct.
 
-**Title:** *Islamist Attack: Up To 50 Christians Feared Kidnapped*
+**Angle:** We should be careful and fair: voluntary courtesy to Muslim colleagues is not the problem. The problem is a double standard if police institutions celebrate one religion but punish officers who ask legitimate questions about it; viewers will understand what to look for in their workplace diversity policies and when an ‘invitation’ becomes pressure.
+
+**Opening line:** "What happens if police can fast for Ramadan but not question Islam?"
+
+**Title:** *Ramadan in the Police: Inclusion or a Double Standard?*
 
 ---
-*Nothing significant today: Beginning of life, End of life, Sexuality, Education, Christian freedoms, Christian society, Secularism*
+*Nothing significant today: Beginning of life, Marriage, Sexuality, Education, Christian freedoms*
