@@ -1,127 +1,105 @@
-# Digest - Christian Legal Centre - 2026-12-30 08:55 UTC
-*Last 24 hours, AI-classified*
-
-## LIFE
-
-### End of life (1)
-- [Esther Rantzen, remembered by Kim Leadbeater](https://news.google.com/rss/articles/CBMipAFBVV95cUxOQVBEM2x1MTFQUkVKanVrYVN5U0Q2WjlXdzlyVjFEQTZtc1Q2d1lKaGRjUVJYaVJDZF9vaHg1YWR1NkJvQnBtUGtFSEdJTUdULUYtRmt4MjNiUzRfZEJVZHFETi1sNFRTenNxSUNjeDZTQU0tdU9DcFFuZDhxbnZON3pKOHlQTG42VGl3c1JtckM5MEFMcVF5RGV6YUNEMHoyNDRVQg?oc=5) — *The Observer*, 05:46  ·  comment  ·  also touches Politics & government
+# Digest - Christian Legal Centre - 2026-12-30 14:46 UTC
+*Last 6 hours, AI-classified*
 
 ## FAMILY
 
-### Marriage (1)
-- [Andy Burnham 'three-year rule' 2027 plan for unmarried couples living together update](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYVZ3NzNSTlltakxJMjRVS3dYNUxsQlJoN3FNYXJCeDFyZ0V1V1hhcFRwdEp5YXF5cDI5a2xXV1VCWFREaUVfS0NMZVBPMHFSSzBUbFVKQUtYcV9QT0dRN2dEZlQta3hxcGMwMnVUR1phOGc2eDVXNWpuZDFVaHdMRGlCZ1Jqd0FEMzJjNG5KU2VCWDh1NHkwTU02RWc5MnVlUkEtaWZKbVJZUURtMGVjcVR4S1NMMU1ZMld4UzFkNW1UUlVJX1hUMmRXVG9sblFFNlHSAdcBQVVfeXFMUC0wUXRSS2dFdEFzcFp0V2pyX3Z6UzkxLVI5WUNhNUU1WmIzRnpvY1E3azFueTFqdHNlVTI0QUdyZ1FYQXY1WnoxSmJhckVCOW1STmNrUVZHVnlvZU9YZFV5YjVabjNiMTZYRGd3amhTNmt2b1N1Z21LMTU0MkgtODVJWGJLNTZWNGJnektGd3ZiWlJzbUVxR1VWRGQyaHBlWnp3VVk5OFFsZGNHeDEwOGdUX3d6a1drU1BneDQ4azlTQUtBdnFqMVBhWC05YTFyTTcxT2cxdlE?oc=5) — *Daily Express*, Tue 12:22  ·  also touches Politics & government
-
 ### Gender (1)
-- [Oxford Failed To Disclose Study Ties To Anti-LGBT “Hate Group,” Advocates Say](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pejk3YXp4U2YtekpGTURGMDRzQ1Q2OHF4bmRRX0VEZV91QjdkZktaZy1yakR4bnhvTFJKRVBseFFjZ0JRYS1pam56eEZkWGtKLUxYNld3NERkR1NtNnNlNFZ1Y2tMN1RYWkF5N2ZWMENnRzQwRU9LazRMaw?oc=5) — *Erin In The Morning | Substack*, 00:14  ·  also touches Education, Freedom of speech
-
-### Sexuality (1)
-- [United Kingdom's Proposed Conversion-Practices Legislation Faces Legal Scrutiny](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWUNDYUZ5YXVud3RFQUpleUlBTTNBM2ltNXJEODJvUWdhYUsySWRFYlUwcjNJUzlwYks5ZG9ka0x3N3Y4cm0xTzNGMmRkd3lDMjhMeDNGcHlWWU9vRWN3aFAtazVFVTU1WTA5akJ0dXZST3o5SGk4T2Y2VUsxUnNjVFhaVy1HekxCaGtzRWlzam5kZ3JYaUIzZllqZ29Tamw4bnl6RlZ3UUlmZ2ZBSDUyR09TaDEyZHlfd2k0?oc=5) — *kalkine.co.uk (also IOL)*, 04:04  ·  also touches Freedom of speech, Christian freedoms, Politics & government
+- [Civil servant sacked for saying people cannot change sex wins discrimination case against the Scottish Government](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN1NtYjRmYVZSOUpCQk1kbWtTelJJVkJXZFQ1RVY5Z1Z6M2FZN0N5LUJaR3M5T1hEU2JVc1JqRDhZVjhFcUd6QTY0WHpaclAwSTVrTGVWR2UyckRLM3hra3FPejllc1JkRkZPS3pyU25BbExKOTlaRzRtOHBKRmpaTjBGYW5zX2w1ek04Y09zVVdMandvZWx0X1ItSTF4R2FEWjhkZUl6dEdKcERsTlY5TXl0OHRwYnlwb01fMEZkRHgxV1l4SGNSYmtrbEY2WEZQMjNLTHJHWTN1NTZpUUdUUGNMZlBOUQ?oc=5) — *Daily Mail (also Scottish Daily Express, The Daily Dazzling Dawn)*, 11:22  ·  also touches Freedom of speech, Politics & government
 
 ## FREEDOM
 
 ### Freedom of speech (1)
-- [In the UK, sharing a blasphemous meme is a crime](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVBqR0gxQWNlOE1JLUlIa3pCbFdDX3czc1RrLXdBeVZtQm5qeTdodTVWWXhheUdtbzRIRWg2R1c5X19JWUZfZXM3MndkdlVic28yYk9UM2ZJaTFJaEg5NUNZUXE2dndpNjdYcEdVNTVjV1JiV3pZTkVYTGFHaTZad3k0MGZCZ2s3QlhWVnp4Yw?oc=5) — *FIRE | Foundation for Individual Rights and Expression*, Tue 16:23  ·  comment  ·  also touches Islam, Secularism
+- [‘It’s ridiculous censorship!’ Meet the people banned by the BBC … for wearing feather and watermelon badges](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbFhfblRiaE9BZlpLZ1pKWnpSQXdWT2hJUGRwMGxzVDNudWFOMmNpV1RyNU95RUdlelk0aktoZmJPOGJJUEZJdEVGZmtzeGh6SEpHa1FER1NWdmlpMDJOSGU3MU1JbnB0dUZuZzJFalBuZlR1eGxNMmFMWFNZa0lZV3ZKMGZnYW0yVHozM0FMZkpsdWpjRXFWZThrYS1Ia2ZiTkl5czAyeXduelJJajZ4RGlVbWh1Zlk1dFN6Sk81bzd6VjBzNXREOWVieWlCQmhNUXRTdHk3cGQxVFB2UlBaRUtUNk91aEdnMGc?oc=5) — *The Guardian (also The Guardian (UK))*, 10:19
 
 ## FOUNDATIONS
 
-### Christian society (4)
-- [Robert Jenrick: British culture at risk unless millions of migrants leave](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbTlQMElPYW9tR014em01U1NnaXdrYWRBZ0RUdGV5VW1CNFdZWTJRS2ZSZE1KdmJSRzBSWThzTVdRRDc2cUJjWGJUREh2bHBNQlRiYl9OelB6c3NKMnhTUzVyYTR4TUctVHM0LTJldjBGeWpvQWZYdC12LXdQd21SQlZVWDE4WkVqUUp3UENaTEV6b085UkFhcW50cWgxMjk0X2RNRGVMVQ?oc=5) — *The Telegraph*, Tue 21:25  ·  also touches Politics & government
-- [More than 18,000 cases of children attacking parents recorded by police in England last year](https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england) — *The Guardian (UK)*, Tue 16:00
-- [Why the Englishness debate erupted in 2026](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMU03bGk2SWNCOUNLUUdBQkFNUjZQNmpsdmNyM0JzcGJBMTEwd1NYcjFSczAwTHl0em56M1BRZW5PYTdYcF84Wlg3Qng4M0pqMjQ5RnVRNElYWXVFY3MyeG5pclJGTVJpSjBxVmNSbDFqRG1DWlp1ajZ0MFJmcFRJNEMwcHZTOFllX1NYSw?oc=5) — *Spiked*, 06:02  ·  comment
-- [A Christophobic Christmas](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fVVVmU3NBSFVVZWliSnN1aC1QdVFJZjk5LVNPVGkzU3FWdzB4UTdpU1RaUE1udzJjQ3cwQkZQY2ZUNnp6aVBHR2taRzF2UXgtLTlSc2JON0dCNFZnYmR3?oc=5) — *The Critic*, 02:00  ·  comment  ·  also touches Secularism
+### Christian society (1)
+- [Britain is no longer Christian because we’re too lazy to go to church](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTDJzcFpPcGwtQkhuV3hFS2syMkt4WWxiWVVaTU43dmZoR080ZVVHR0hjcl9ZYkNraTBaN3YtR2xTSFFyTnJsTk9JS1pRM3JMY0RNOVlYc1NHdmV2MWNvX1hCVG1hT3RFeTF3ekxNRTRPRzdRUzFRVklteVpDOE9UXzk1ZGludXlvamp0X0Q2NVJyTVJqdVlSVWE1akZUREZja0E?oc=5) — *The Telegraph*, 10:00  ·  comment  ·  also touches Church
 
-### Islam (3)
-- [Nick Timothy MP posts about Islam every two days and 99% of his tweets are negative, study finds](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY1h2Z1Q5YWZzU01zRWktTW1YbmZtaU12QXY4YXZMUTlHai0zY1hnMzhVNV8yOUN0b1Rvd1pUWFdCZEtCSng0T2o5ZnFVbEhDM25Da1c5Wi01RGRHVE9RdVRpQWNCUlIzcWVyYlpoS0IyeDVsZ2tXQzc3NEtnTUpfdTA2ckVtMWZuanhjTG1HYXZBRG1iNDBLeXhwcnhzV0FhZ1pVN3hudW5WcXdmYjRXU3NWeXhkemxUR1NlNXo4bm5jSWtPeUJfOQ?oc=5) — *5Pillars*, Tue 13:34  ·  also touches Politics & government, Freedom of speech
-- [UK Islamic Scholar: Christmas Unconnected To Jesus](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmtxajZWNmNRRXNOTXRnMHR0dlg5T2VlNFFLUW5QZnhmVkhCdmo3ZkpmcFFFMkZUVHpHbEJwU3BEdVFZQ2k3M3d2UHdOYXVxS2FMSGZ1SmFETkswMkhEdmNIUTh0OFlwcl9yQ1JsXzZMbFRVZWFka3dpRGNETlRqMEpzcW9DNDBScVBOVzU5dXlyS1pkQmlxOA?oc=5) — *MEMRI | Middle East Media Research Institute (also Reform UK)*, Tue 12:39  ·  also touches Christian society
-- [The Left would rather cry Islamophobia than face the truth about rape gangs, writes Nick Timothy](https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0FBUnUzdWdPcklRalhKc1lHMHc1Qkp5NkpmX3JyMkk5U0FZdmxSOWd1aTNGYy1vRzRUbXlCeDZBdjFLS3NvUF82bm1FazRGV1NuM1BCMFNneVY2OW16VUY1cUNIX3NqMVY0MUdaLTFObjV5R0Y1bTlNR3BxZkhDNWlKa1M4cTgtUmh1UmVfZlJtRGJ5Y2luSzA4ZkNiSnBZc2VwOWhDWEpMMHdZSzBlNTlOWQ?oc=5) — *GB News*, Tue 11:57  ·  comment  ·  also touches Freedom of speech, Politics & government
+### Islam (2)
+- [Anti-Muslim hate crimes rise by 15% in England and Wales: report](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTC1POHgyNDdwa0RseFUtZno2WHBuc3hrZTJtblhOT2hkQUJmWFNHY21yOXh1QmlueExwNGl4YmE4VmViVFc0MGtHYV9VOGJmRFcyVU1aQ2N4LWNHNU9kVjZmLWR1WFp5Tlp2MVFSWnljLUZGeE13ZDJEUklib2xRZHY0dFhaQ3YwdldoVVV2UVVpZXo0WHktbVlhTkVWcDNGWUJJNkxtMTY?oc=5) — *www.taghribnews.com*, 11:45  ·  also touches Freedom of speech, Politics & government
+- [Islamist extremists are weaponising national institutions against me](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmhOMTVWS3p6OGwtTHRoWmZuaTQ1M0xjNWdwMW13NjRPZm03T2wyN1lNQ3lnbHhXOHpBWDFta3k2aEdwMVh2bzZzcUZQWVo3UnEyT2tVUWNweVVMbTZYVkxWdENReDJHd1lyWHRWOWt2ZXdtaWl2RHpsWmc1RjFFZ0E0MkZia2lrTlBNU2NFcWNPQlpKZzNJSjhMV1F6TVN2cEE?oc=5) — *The Telegraph*, 09:00  ·  comment  ·  also touches Freedom of speech, Secularism
 
-### Church (2)
-- [Archbishop of Canterbury accused of failing to defend Britain's Christian heritage](https://news.google.com/rss/articles/CBMiugFBVV95cUxOYzBwekZpV2IweDkzckJ1eVR3QUhud1lRandHNW90YmdPcFdLYVNtaGJmZUEyVXZITXVEU05NaUJlVDcwZnVTQ0RzUjhyaVJRUkVyMVJQRFJhZklnZ2RtYkNMcjBDOUg5dEhFTmdRVTBxYVpkdENtbDdtcVFGRlU2NTRUcklpanA4amZ1ajREYnBUSWtMOUNxS1ljdG95aUtCem9OdlZFMDdJbk41WVF5M01Yd2txbzJ3akE?oc=5) — *www.christiantoday.com*, Tue 13:10  ·  also touches Christian society
-- [Survivor of ‘cult’ service feels ‘angry’ and ‘brushed-off’ by Bishop’s response](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUm9ZN05rYWNfNkd4eElYNWFWZm9OeXFHLWxub0s5bjZaQ0toUjBQaFFOZFBwSGROdG5tdmNNN0dQTGRERWxDeWZpeXB4a19nb0RSRmRqRER5YWhKV2JOZlFzX3Z6VnNmdkFLbGIxYWJjeGRQT05xSGVPQUVZOUtGb3NMUlVCMzcyMjNIOXdqX0FOMVBucm5UaE9Wb2FGeEx5UDJxeW1neDg1N1lMQVcwV18tU3ZWSk9TeUZOdDN3dFlCUQ?oc=5) — *The Star*, 05:00
-
-## 🌍 INTERNATIONAL (3)
-- [Every Half Hour A Canadian Is Killed By Euthanasia, Report Shows](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWkFMb25TdDVSN1cxblg1QnpJNW0wU3ZIWFJQZnpiU2kxUmZvWWoxSUhDQ2N5NDhwOHQwSUw0ZXZsMXhxblhQVDZ0OGlleUdoNjlRQ3lwYWxQa2lOdDlOSzhQWEFpeUtMb2FQMEoyUjBvVmNlVE1oQkJhT1R3cFVEeWlVZw?oc=5) — *AOL.co.uk*, Tue 17:46  ·  End of life
-- [Mozambique: At least 34 Christians beheaded in church massacre during prayer session](https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0FzQVYwenc2MjJWTGlnM1FZd2VERnUtbzlmWkNXXzRrdWhtLUQwejhibEFoWktzVW1DXzdyRy1UYnFiWTVULXp1bmltTkU1dHlnMjdiNkhsbzlwbkxrMkoxeUlYOGhYY3NaVExSdTBvZllLY3I3bHRKNUhDdGdJSXJoUlZPLUlGV0ExM3JLYkQ?oc=5) — *GB News (also lbc.co.uk, Daily Star)*, Tue 12:30  ·  Church  ·  also touches Islam
-- [Persecution of Christians 'getting worse' around the world, Archbishop of Canterbury warns](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWUxQk41OUpMU1h4bVluU1RBdTQtT2dnbGtIdHlpV3licnpMSnM2NHdzWkNtcFpWci1BSG1OUGpORHlGZVZtWHZYUFJUdW1jVHlyNWx6TC1KbXpYRzJaUGplbzhWV3k4cjhMb2NVRVdHTmY2cTZ6ZklrNElVVjN1ZHhIbDZyOFpWV3NZR1YyRk01UQ?oc=5) — *LBC (also The Independent, Peoples Gazette Nigeria, The Archbishop of Canterbury)*, Tue 18:56  ·  Church  ·  also touches Christian society
+## 🌍 INTERNATIONAL (4)
+- [ISIS terrorists behead 34 Christians, burn church](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1waUxlZTh0Q18xaGtEREpkekN0aGlmRlFzTXBqdUJaSkF4Y1VBNVVsTXpYQVNubGhlVXRwQzh6ZHdVVnhLZ0lCV0hULTJFRHhrYlRhR1B3?oc=5) — *Fox News*, 14:25  ·  Church  ·  also touches Islam
+- [Disabled man living in care home at 24 to be euthanised on his birthday](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeUtwMWl1eS13SjRpUHFoYmw4VXdIQTBBOHYzQldtZC1EYVpGQnRvNVFabUJLR1Vvb1JJWEdpNTJyOWkxNW8wbTltR25QSTMtblBMaWIzZU5lRXkyb3lSUXk1QVIxdEtXdGFQM2VoY2V2NTVWdTlRMGNSNUdTT3NOYTg3NHlPanFod0E?oc=5) — *Daily Star*, 11:13  ·  End of life
+- [Archbishop of Canterbury: Christian persecution is getting worse](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUEM5S1ppNlVsQ1pGeXZYT0R3dFZuWmxEUDlnelRHU2FYalpVaEZ4ZThiUVhEVGI2aDNJanJkZEdqOGRnOEpldUlFTV9IS3o5Vy0zUzJzQmhMbkc2NlB3YlVCLUVrME1XekRoNDlNOTdLWlNvaDZTTGJnZnRIaTdZOGpPbUNUZWNEM19QUENwUndwN1U1MUE?oc=5) — *The Telegraph (also AOL.co.uk, Peoples Gazette Nigeria)*, 09:14  ·  Church
+- [Why are Christians being slaughtered in Africa?](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUnBtU0dpdDkzanVGUGpvb2Rmd2V2cTBwTVh0T2l6T3phdjNOSEJQcUo4TzZQMUlfZ294QnJxdFJoWTRQMy15WHBaYkFLRi0yNmtVcnRaREhKZkZNeXdMdjAxMGhaTzFyS2VNME05dzlRUXB0aS02WXozYkFuODFnc0RtMndVa2VNNGJoUWU0V3J0QXgzeFBVRWNfdjBOMGZsWTRkZA?oc=5) — *The Times*, 10:47  ·  comment  ·  Church  ·  also touches Islam
 
 ---
 
 # 🎯 Top 5 to comment on
 
-### 1. [The Left would rather cry Islamophobia than face the truth about rape gangs, writes Nick Timothy](https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0FBUnUzdWdPcklRalhKc1lHMHc1Qkp5NkpmX3JyMkk5U0FZdmxSOWd1aTNGYy1vRzRUbXlCeDZBdjFLS3NvUF82bm1FazRGV1NuM1BCMFNneVY2OW16VUY1cUNIX3NqMVY0MUdaLTFObjV5R0Y1bTlNR3BxZkhDNWlKa1M4cTgtUmh1UmVfZlJtRGJ5Y2luSzA4ZkNiSnBZc2VwOWhDWEpMMHdZSzBlNTlOWQ?oc=5)
-*Islam · GB News*
+### 1. [Civil servant sacked for saying people cannot change sex wins discrimination case against the Scottish Government](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN1NtYjRmYVZSOUpCQk1kbWtTelJJVkJXZFQ1RVY5Z1Z6M2FZN0N5LUJaR3M5T1hEU2JVc1JqRDhZVjhFcUd6QTY0WHpaclAwSTVrTGVWR2UyckRLM3hra3FPejllc1JkRkZPS3pyU25BbExKOTlaRzRtOHBKRmpaTjBGYW5zX2w1ek04Y09zVVdMandvZWx0X1ItSTF4R2FEWjhkZUl6dEdKcERsTlY5TXl0OHRwYnlwb01fMEZkRHgxV1l4SGNSYmtrbEY2WEZQMjNLTHJHWTN1NTZpUUdUUGNMZlBOUQ?oc=5)
+*Gender · Daily Mail*
 
-GB News published Nick Timothy’s argument that accusations of Islamophobia are used to avoid facing uncomfortable truths about rape gangs and the failures of authorities to protect girls.
+A civil servant who was sacked after saying that people cannot change sex has won a discrimination case against the Scottish Government. The case is being reported as another significant ruling protecting gender-critical belief at work.
 
-**⚖️ OUR CASE:** 'Sarah' was subjected to exactly this: groomed from age 15, repeatedly raped, forced into sharia marriages, forced to convert to Islam and made to have eight abortions, while authorities failed her.
+**⚖️ OUR CASE:** Victoria Culf was cancelled and reported to the police for saying it is harmful for children to try to change their sex; this case shows the same belief being punished in public life.
 
-**Who this hits:** This affects vulnerable girls, their parents, and survivors still trying to be believed. It also affects police, teachers and social workers who may be afraid to name religious or cultural factors for fear of being branded racist or Islamophobic.
+**Who this hits:** This affects employees who are being asked to affirm gender ideology at work, especially in public bodies, schools, councils and the NHS. It also matters for managers who need to know that lawful belief cannot simply be treated as bigotry.
 
-**Angle:** Our line is simple: protecting children must come before protecting institutional reputations or avoiding difficult words. Viewers will understand why grooming-gang inquiries must ask about forced conversion, sharia marriage, intimidation and official silence — and why they should press MPs and councillors not to hide behind labels.
+**Angle:** We should say this ruling confirms what many ordinary Christians and gender-critical employees need to hear: you do not lose your rights because you believe biological sex is real. Viewers will understand that they should keep records, ask for policies in writing, and not assume HR is always stating the law correctly.
 
-**Opening line:** "What if fear of one word let rape gangs keep abusing girls?"
+**Opening line:** "Can your employer sack you for saying men cannot become women?"
 
-**Title:** *Rape gangs: when ‘Islamophobia’ silences victims*
+**Title:** *Civil servant wins after being sacked for saying sex is real*
 
-### 2. [United Kingdom's Proposed Conversion-Practices Legislation Faces Legal Scrutiny](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWUNDYUZ5YXVud3RFQUpleUlBTTNBM2ltNXJEODJvUWdhYUsySWRFYlUwcjNJUzlwYks5ZG9ka0x3N3Y4cm0xTzNGMmRkd3lDMjhMeDNGcHlWWU9vRWN3aFAtazVFVTU1WTA5akJ0dXZST3o5SGk4T2Y2VUsxUnNjVFhaVy1HekxCaGtzRWlzam5kZ3JYaUIzZllqZ29Tamw4bnl6RlZ3UUlmZ2ZBSDUyR09TaDEyZHlfd2k0?oc=5)
-*Sexuality · kalkine.co.uk*
+### 2. [Islamist extremists are weaponising national institutions against me](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmhOMTVWS3p6OGwtTHRoWmZuaTQ1M0xjNWdwMW13NjRPZm03T2wyN1lNQ3lnbHhXOHpBWDFta3k2aEdwMVh2bzZzcUZQWVo3UnEyT2tVUWNweVVMbTZYVkxWdENReDJHd1lyWHRWOWt2ZXdtaWl2RHpsWmc1RjFFZ0E0MkZia2lrTlBNU2NFcWNPQlpKZzNJSjhMV1F6TVN2cEE?oc=5)
+*Islam · The Telegraph*
 
-The proposed UK conversion-practices legislation is reportedly facing legal scrutiny over how far it could go and whether it risks criminalising ordinary religious speech, prayer and pastoral care.
+A Telegraph article warns that Islamist extremists are using Britain’s own institutions, complaints systems and public language around hate and extremism to silence critics. The core allegation is that official bodies can end up punishing those who challenge Islamism rather than confronting Islamism itself.
 
-**⚖️ OUR CASE:** Matthew Grech is being prosecuted in Malta for sharing his Christian testimony of leaving a homosexual lifestyle — the kind of case showing how conversion-practices laws can move from banning coercion to criminalising speech.
+**⚖️ OUR CASE:** Luke Salmons was suspended and forced to resign as a police community support officer after questioning Islam during mandatory diversity training; his case shows how public institutions can treat legitimate criticism of Islam as misconduct.
 
-**Who this hits:** This affects pastors, youth leaders, Christian counsellors, parents and anyone who asks for prayer about sexuality or gender. If the law is badly drafted, a private conversation in a church office or family home could become legally risky.
+**Who this hits:** This affects police officers, teachers, civil servants and charity workers who may be afraid to ask honest questions about Islam, sharia or extremism at work. It also affects victims of grooming, coercion or abuse who fear being branded hateful if they name what happened.
 
-**Angle:** We should say that coercion and abuse are already wrong, but consensual prayer, preaching, testimony and pastoral support must not be treated as crimes. Viewers should be encouraged to ask their MP whether any Bill will explicitly protect ordinary Christian teaching and voluntary conversations.
+**Angle:** Our line is that Britain must not import a blasphemy code through the back door. Viewers will see how words like ‘hate’, ‘Islamophobia’ and ‘extremism’ can be used to shut down necessary scrutiny, and why they should challenge vague workplace policies that make religion immune from criticism.
 
-**Opening line:** "Could praying with someone become evidence of a crime?"
+**Opening line:** "What happens when criticising Islamism is treated as the real offence?"
 
-**Title:** *Conversion therapy bans: will prayer and pastoral care be protected?*
+**Title:** *Are British institutions being used to silence criticism of Islamism?*
 
-### 3. [In the UK, sharing a blasphemous meme is a crime](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVBqR0gxQWNlOE1JLUlIa3pCbFdDX3czc1RrLXdBeVZtQm5qeTdodTVWWXhheUdtbzRIRWg2R1c5X19JWUZfZXM3MndkdlVic28yYk9UM2ZJaTFJaEg5NUNZUXE2dndpNjdYcEdVNTVjV1JiV3pZTkVYTGFHaTZad3k0MGZCZ2s3QlhWVnp4Yw?oc=5)
-*Freedom of speech · FIRE | Foundation for Individual Rights and Expression*
+### 3. [Disabled man living in care home at 24 to be euthanised on his birthday](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeUtwMWl1eS13SjRpUHFoYmw4VXdIQTBBOHYzQldtZC1EYVpGQnRvNVFabUJLR1Vvb1JJWEdpNTJyOWkxNW8wbTltR25QSTMtblBMaWIzZU5lRXkyb3lSUXk1QVIxdEtXdGFQM2VoY2V2NTVWdTlRMGNSNUdTT3NOYTg3NHlPanFod0E?oc=5)
+*End of life · Daily Star*
 
-FIRE highlighted the way UK law and policing can punish offensive or allegedly blasphemous online speech, even though formal blasphemy laws have been abolished.
+A 24-year-old disabled man living in a care home is reportedly due to be euthanised on his birthday. The story puts a human face on what happens when assisted dying is presented as a compassionate solution for people who need long-term care and support.
 
-**⚖️ OUR CASE:** John Steele was arrested and prosecuted for asking about the Qur'an’s teaching on domestic violence, showing how criticism or questioning of Islam can still become a police matter.
+**⚖️ OUR CASE:** Sudiksha Thirumalesh fought for her life and for the freedom to seek alternative treatment when doctors said treatment should be withdrawn; her case shows how vulnerable patients can find their will to live overridden by medical systems.
 
-**Who this hits:** This affects anyone who posts about religion online, street preachers, teachers and ordinary Christians discussing Islam or Christianity in public. A joke, question or criticism can lead to a police visit, an arrest record or consequences at work.
+**Who this hits:** This affects disabled people, care home residents, elderly relatives and families who already worry that support is expensive or burdensome. It also affects anyone whose loved one may one day be told that death is easier than proper care.
 
-**Angle:** Our line is that Britain must not reintroduce blasphemy law through hate-speech policy, public-order powers or police overreach. Viewers will understand why free speech includes the right to offend, and why they should calmly record incidents, seek legal advice and challenge police action when lawful speech is treated as criminal.
+**Angle:** We should warn that euthanasia changes the question from ‘how can we care for you?’ to ‘why are you still here?’ Viewers will understand why assisted suicide laws are not just about rare tragic cases, but about pressure on the disabled, lonely and dependent, and why better palliative and social care must come first.
 
-**Opening line:** "Britain abolished blasphemy laws—so why are police still policing offence?"
+**Opening line:** "What does it say when a disabled 24-year-old is offered death, not hope?"
 
-**Title:** *Blasphemy by the back door: free speech after a meme case*
+**Title:** *Disabled man to be euthanised at 24: where assisted dying leads*
 
-### 4. [Oxford Failed To Disclose Study Ties To Anti-LGBT “Hate Group,” Advocates Say](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pejk3YXp4U2YtekpGTURGMDRzQ1Q2OHF4bmRRX0VEZV91QjdkZktaZy1yakR4bnhvTFJKRVBseFFjZ0JRYS1pam56eEZkWGtKLUxYNld3NERkR1NtNnNlNFZ1Y2tMN1RYWkF5N2ZWMENnRzQwRU9LazRMaw?oc=5)
-*Gender · Erin In The Morning | Substack*
+### 4. [ISIS terrorists behead 34 Christians, burn church](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1waUxlZTh0Q18xaGtEREpkekN0aGlmRlFzTXBqdUJaSkF4Y1VBNVVsTXpYQVNubGhlVXRwQzh6ZHdVVnhLZ0lCV0hULTJFRHhrYlRhR1B3?oc=5)
+*Church · Fox News*
 
-Activists have accused Oxford of failing to disclose links between a study and a group they describe as anti-LGBT, turning a dispute about research into a row over who is allowed to question gender ideology.
+Reports say ISIS terrorists beheaded 34 Christians and burned a church in an attack on a Christian community. It is another brutal example of Christians being targeted because of their faith.
 
-**⚖️ OUR CASE:** Victoria Culf was cancelled and reported to the police for saying it is harmful for children to try to change their sex, matching the pattern of safeguarding concerns being branded hateful.
+**Who this hits:** This affects Christian families in parts of Africa and the Middle East who worship knowing their church could be attacked. It also affects British churches that pray, give and speak for persecuted believers who are often forgotten in mainstream debate.
 
-**Who this hits:** This affects parents trying to understand what is happening in gender medicine, as well as doctors, academics and students who want to ask whether treatments for children are safe. It also affects families who fear that ordinary safeguarding questions will be treated as bigotry.
+**Angle:** We should say plainly that anti-Christian persecution is one of the great human rights crises of our time. Viewers will gain a concrete story to pray about, share, and raise with MPs when asking whether UK foreign policy and aid are taking Christian persecution seriously.
 
-**Angle:** We should say that calling someone a ‘hate group’ is not an answer to evidence, especially after the Tavistock scandal and the Cass Review. Viewers will gain a simple test: do not stop at the label — ask what the evidence says, whether children are protected, and whether researchers are being allowed to speak freely.
+**Opening line:** "Thirty-four Christians beheaded — why is the world so quiet?"
 
-**Opening line:** "When did questioning child gender medicine become a career-threatening accusation?"
+**Title:** *ISIS beheads Christians and burns church: the persecution Britain ignores*
 
-**Title:** *Oxford row shows how ‘hate’ labels chill gender debate*
+### 5. [Why are Christians being slaughtered in Africa?](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUnBtU0dpdDkzanVGUGpvb2Rmd2V2cTBwTVh0T2l6T3phdjNOSEJQcUo4TzZQMUlfZ294QnJxdFJoWTRQMy15WHBaYkFLRi0yNmtVcnRaREhKZkZNeXdMdjAxMGhaTzFyS2VNME05dzlRUXB0aS02WXozYkFuODFnc0RtMndVa2VNNGJoUWU0V3J0QXgzeFBVRWNfdjBOMGZsWTRkZA?oc=5)
+*Church · The Times*
 
-### 5. [Every Half Hour A Canadian Is Killed By Euthanasia, Report Shows](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWkFMb25TdDVSN1cxblg1QnpJNW0wU3ZIWFJQZnpiU2kxUmZvWWoxSUhDQ2N5NDhwOHQwSUw0ZXZsMXhxblhQVDZ0OGlleUdoNjlRQ3lwYWxQa2lOdDlOSzhQWEFpeUtMb2FQMEoyUjBvVmNlVE1oQkJhT1R3cFVEeWlVZw?oc=5)
-*End of life · AOL.co.uk*
+The Times is asking why Christians are being slaughtered in Africa, reflecting growing concern about anti-Christian violence across the continent. The story looks beyond one attack to the wider pattern of churches, villages and believers being targeted.
 
-A report says Canada’s euthanasia system is now ending lives at the rate of roughly one person every half hour, showing how quickly assisted dying can become normalised once legalised.
+**Who this hits:** This affects Christians in Britain who may hear about isolated massacres but not understand the scale or pattern behind them. It also affects mission partners, charities and churches with links to Nigeria, the Sahel and other areas where believers are under pressure.
 
-**⚖️ OUR CASE:** Indi Gregory and Sudiksha Thirumalesh were not assisted-suicide cases; both families fought a medical and legal system that decided further life-sustaining treatment was not in their best interests, illustrating the danger of vulnerable lives being judged not worth preserving.
+**Angle:** Our angle is that these killings are not random local tragedies; many are part of a wider crisis of jihadist violence, weak government protection and international indifference. Viewers will understand how to pray more intelligently, support persecuted believers, and ask why anti-Christian violence receives so little sustained political attention.
 
-**Who this hits:** This affects elderly relatives, disabled people, seriously ill patients and families worried about what doctors may suggest when care becomes expensive or difficult. It is directly relevant to anyone watching the UK debate on assisted suicide.
+**Opening line:** "Why are African Christians being murdered while the West looks away?"
 
-**Angle:** Our line is that Canada is not a distant scare story but a warning about what happens when the law changes the meaning of medical care. Viewers should ask their MP whether safeguards would stop pressure on the lonely, disabled or elderly — and why better palliative care is not the urgent priority.
-
-**Opening line:** "Canada’s euthanasia system now ends a life every half hour."
-
-**Title:** *Canada’s euthanasia figures are a warning for Britain*
+**Title:** *Why are Christians being slaughtered in Africa?*
 
 ---
-*Nothing significant today: Beginning of life, Education, Christian freedoms, Secularism*
+*Nothing significant today: Beginning of life, Marriage, Sexuality, Education, Christian freedoms, Secularism*
