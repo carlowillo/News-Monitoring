@@ -1,3 +1,45 @@
+# Digest - Christian Legal Centre - 2026-12-31 14:57 UTC
+*Last 6 hours, AI-classified*
+
+## LIFE
+
+### End of life (1)
+- ['I was given the option to die — but not the support to live independently'](https://news.google.com/rss/articles/CBMihgFBVV95cUxQdG45UE5EMkw0WXl2NlVTa1JRY2h3cGhON2thVktXUlIxYVEtenE3Vzd3cENpN3FTSmJvTGNvUW11QlY3STdPd3VKam92bXdxQzBjVXhDd2xHWHA1Z3RfTlczZ1hsVjZXTm85RjdNMEdjdFhsSGVMaHVLc2taeFZzWGxrWXlDd9IBiwFBVV95cUxORHF2MTBUdnJpRHhYMEc1dVJDVV82MmxQOXZEaDhnTUVVZEJXN0Joa2ZRNTdqdFNMWTdtS0F2TjRMV3hyTUQ4dHJkQUh2MzA3YXQxaWUtb0xSRUl3RVUtREZIM01pdEdydk9iamg5bmYzVTd5WEVZN2pYcjNqNkllSUZiWGZDTDhFSWQw?oc=5) — *The Mirror*, 14:07  ·  comment
+
+## FAMILY
+
+### Marriage (1)
+- [Why do couples break up?](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5NHlCNFZMS3l6VnJwOFdqUHdoRFNlOG9Cc0JYV0xsX1ZQWmF3TEM4eE00aV9ZQ05XT3RCQ0hiRjFMZDQ3MFZRLTRJeHU1Q2pTa3hWa1FkNG5la2hJZVpPUDRlN29DTmF0SVBXd2F3?oc=5) — *The Tablet*, 11:03  ·  comment
+
+### Gender (1)
+- [Harry Potter star Kit Harington breaks silence on JK Rowling trans row](https://news.google.com/rss/articles/CBMilwFBVV95cUxORlZGeWNDUkNad1VEa3ZHS3BKeW5tbU1MS3M2aGg1dlRsdnQ2Nml1MERycldma3NRN2VJaktvakV3ZnlTSFFFVFpEM3piS3Q0VE5uVFIyZl9RRUhUZ3pYNDJsRDBoX3NGRHZQQXREMmxWM1NfNXRuaXU5VXh5ejBwNGs0NmlFc0hpSkEzeF90VC1HQWxrR0pj?oc=5) — *London Evening Standard*, 11:52  ·  comment  ·  also touches Freedom of speech
+
+## FREEDOM
+
+### Freedom of speech (1)
+- [Teenager arrested over Facebook posts sues police](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGNobFlscVowTmI1UnlmZmd0cDhNSk9UTk1fOUx2LXliby1kWXUwaWpLQkhJSmc5blZyelhRZmdkeFpCYnlMdUlWRUVnbjhSQkc5cFpHTEsxNjZzNVMzV1FOaXpINEVISHdKNGFUcS1KY3ZpQ3gxU1BwQ1h2ak43SEh0RXF3SGRRakY2c0hmWThhVDNLeXEtNEtR?oc=5) — *The Telegraph*, 14:00
+
+## FOUNDATIONS
+
+### Christian society (1)
+- [How ‘multicultural patriotism’ can save Britain](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSlJ5VmxPRTVpZXFzVGNRbnh1eWpjWXZDRDg2cUxqSnJudjFPc01xSTd2NDNuTWFEVnlGU0FnM3VpLWRNU1FvNk16dW45T2VFYk1OZndJQkdOUTRVNVZsZ3RQNUMxN2d0a1JJOTRySDlCbjZjUFV6d1QtNzdmTkM5d3VR?oc=5) — *The Spectator*, 14:17  ·  comment  ·  also touches Islam
+
+### Islam (2)
+- [Mosques accused of extremism given licences to sponsor visas for visiting preachers](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTDNNczBLMWlxVkcxVUQyQWgwNEM0RGlNekFPVTJsalA0UnlDX3FyZHlPSGswdzFIa28tczVPTkxMbGVtVG93X042elNuY1NrM1hIenRCZ1E3SVJCYUxud1NNeEFJSTdpVVFpT3R1cWpJQy0zNGRRTXNGWFMya2NRb01HU0hHeVJyeEo0bDExU3V0bEdUY1c0YTZrdTFGUUpPQldxSXV1RFYwU3dWOTB6OWt3Zm9MSDZoQWdIdnVkWQ?oc=5) — *The Jewish Chronicle*, 12:57  ·  also touches Politics & government
+- [Most forces report spike in antisemetic and anti-Muslim hate crimes](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUTFjU1VodjZ3bFhWcGNHc0ptUkJDMUh1OW04ek1pUjVncU5wcjdNZW45ZG9DQzhaMUVhQTg0YWY0LXBIQ05Bdzd2ZU84cHd2UUt1Z2p5RVNlbkQ4bDhhTUNtZ1hEcEFqQ3BHc1BCdG1nM2J4dDBJTFAzOW5aUUxaOGlrWmhiSExwcFM1TU1UdnZza0RZWjg3RkxLVm1GbS1ia0VLbVMzUEVNN3FsR3dzbWxaOA?oc=5) — *Police Oracle*, 10:27  ·  also touches Freedom of speech
+
+### Church (2)
+- [Archbishop of Canterbury urges Christians to stand in solidarity with persecuted believers](https://news.google.com/rss/articles/CBMixAFBVV95cUxNb0lYSXQxem10RHNwLUNYVWJCcER4NGJjLW9qWDRxZ3ZVMnhyUXU0LVJvVUIwcldwTDdsT3kyVm1LUFRzNUE2SmppOXJFRHpZM3d1MGh6dHJ6enR5VGpmNzZnNDJnTUJOelRjZExBSmQyVV9CU0drdk5JTUM3THZka1NYeU50UmtON25jeTc4T09JTF9ZU1gtSDZsNlJWTkZqcUlzVzNxcE9iNndCRFRYRzZHT3VZUWNFNEhBVGY4Q1ZKalN0?oc=5) — *www.christiantoday.com*, 11:02  ·  also touches Christian society
+- [Prominent Catholics and other Christian and faith leaders awarded New Year Honours](https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGRZSjBDX0Q5Q2U3LUliZ3dLRHN1SXplWEZ0SmlNQ2dTRHdPWHcxZ1ZmMEozQ0FiTnEzMDVtaHc0RXVYeUZMdXBUenJQWmRPankwVlFaZlNyVXlKVGhVLUNZcXU5aWpwSnJzYU9XNHJlNFZsZmtSSVBESk5HZ2Q1Z2lIMnAyUmUxcTBrTHVpczVaRDlLYVNfUHF0bjh5a2JBYzVKQXRqUGpOaHVrWE9CV3pKT1JsMDA?oc=5) — *The Tablet*, 09:13  ·  also touches Christian society
+
+## 🌍 INTERNATIONAL (1)
+- [China accused of crackdown on unofficial Christian groups in 2026](https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests) — *The Guardian (UK)*, 14:18  ·  Church  ·  also touches Christian freedoms
+
+---
+*Nothing significant today: Beginning of life, Sexuality, Education, Christian freedoms, Secularism*
+
+---
+
 # Digest - Christian Legal Centre - 2026-12-31 08:54 UTC
 *Last 24 hours, AI-classified*
 
@@ -10380,85 +10422,3 @@ A court ruling has addressed the admissions criteria used by Twyford School, put
 - [New Zealand High Court strikes down puberty blocker ban](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW43SElka0hsZ2RieVJYY1NBYnlnaUpOUEc4dGxmWEUxUDdtWk1FeXc3QTc3Q0FyMExjeFE0NmpDVHJLdHdSX01SVjhvYXRRYWVZRHJWdXRGeGZQQlA0Q3luLWo0SEFMYnN1S0x4T05aYVpqQnMzb3lvdTdSLVQ5b19fLVpLYVd4U1RrM2lOZ01vY0hXT2xhaURGZUFkQkQ4?oc=5) — *Los Angeles Blade (also LGBTQ Nation)*, Thu 19:00  ·  Gender
 - [Isle of Man assisted suicide law receives Royal Assent](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYW9RTnM0LVpkWjBOdzd1LTVQem9RQ1A0eGlXeThHU21VcW5ENUZXcEFLZUNaV3pHc1A3UWhwZU5QOGFtVlMwZnlrU1ZiT3JGcVdRRHQ1U0hTZkJldGJiclRIQldndWlWU3hNRDJGZW1xWTJvR2NTbGNVeFVlQ2RTdEFmeFlSV1QtQkthSjJ2Z3g?oc=5) — *Christian Action Research and Education*, Thu 16:39  ·  End of life  ·  also touches End of life
 - [Archbishop issues pastoral message to Isle of Man faithful before 'Assisted Dying' becomes law on the island](https://news.google.com/rss/articles/CBMizAFBVV95cUxNZWdrRVozYWVQaVNVVDdmSTJFeFI4TDhYNUEyY05oRWM2dWhFeVV5Vk1tY3k0cFUxUWRyeEtHbjJCUEh4YjNHNHVFMUIxWkxDNklDbDdPZFBFSExIVEpzdmd0Z284MDR2MnZWTUliMHR2Q2NlR3o4ODBXTlZPbnFJQVp2cFBsV3BNZHNfcFdSdW5YUGdWRUFYZVpFekI5RUNuRHdrdlkzX2tfWDlaRDhqU3FDb1A4WFZ0MEFmTG9LN3FMb3hNbi1DU29tWWk?oc=5) — *Catholic Church in England and Wales*, Thu 16:42  ·  comment  ·  End of life  ·  also touches Church
-
----
-
-# 🎯 Top 5 to comment on
-
-### 1. [Grooming Gangs Inquiry announces 'accountability hearings'](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjhkSHZQM1c0bzB0LWR3Y185RDZzVXc2WVNOWGJCc3BGU3g0enNGeG8tWW90THJDUjhjX04tNXZGMXJVaFptalJndTItVHlkUUVJcWZqSzNGd2xOejFDRFVZZkpYZk16WnJ3VkNqWlBWNUhwY2VnT3JrRWg4NkcwQ2NhNzJxUHJHTF9TaW5YNlZ3VUoxc2xNU2lGQQ?oc=5)
-*Islam · The Star*
-
-The national Grooming Gangs Inquiry has announced 'accountability hearings' examining how authorities handled organised child sexual exploitation. The focus is not just what happened to victims, but who in councils, police, social services and public bodies failed to act.
-
-**⚖️ OUR CASE:** 'Sarah' was subjected to exactly this kind of abuse: grooming, repeated rape, forced conversion to Islam, forced sharia marriages and repeated institutional failure.
-
-**Who this hits:** This affects survivors still waiting for justice, and parents who need to know whether local authorities will protect children even when the facts are politically or culturally uncomfortable. It also matters for social workers, police officers and councillors who may face pressure not to speak plainly about grooming gangs.
-
-**Angle:** Our line is that accountability must mean naming the failures honestly, including religious and cultural factors where they are relevant. Viewers will understand why vague language and fear of 'Islamophobia' can leave children unprotected, and why survivors need truth rather than another managed process.
-
-**Opening line:** "What happens when fear of offence lets children be raped?"
-
-**Title:** *Grooming gangs: will the inquiry finally name who failed the victims?*
-
-### 2. [Militant doctors' union criticises NHS single-sex guidance and backs hospitals allowing trans women on to female wards](https://news.google.com/rss/articles/CBMirwFBVV95cUxPXzRVS09HR1NQano1VGxmR1JaV1JsNFhqa2Juek45SmpuWjZfc3hjS1lXNXZNaTlPSlZQVGI3ZER6d05Xb2VPV0l1UnZZTkZnbmI2V3kwclVyNkFiVFFyQlZIVzd0aTRKM3JJTWc4SXM1NGV1cVZhblRPVzk5dlFlRXJaa192TzFWeVVmNFk4QnZ6TDZqbFdxbDNGV0EwcmdDeU9uajRVakQzdWh3cW1V0gG0AUFVX3lxTE93QkNBMjhpejlxRFVITmdvVFBJNjcyQVljeElIWFNxTWlqM1BWMEhNWC1YVnJzZHZEVFVIWEdHdVRLV1FMa2VFb19WTjcwM3Fsekx5OFhaMkVhc1JYMHF3ZDZVZzlhYy1HcjZpbWl2UFVNZllEOE9yMG50ZWtWTXJBOThHZlVWdjFuaHNSMHRBUnF2Y3lhZjJjclplYVZPX0UyMnZKeHE2dk9za2tYVnhsVTI2WA?oc=5)
-*Gender · Daily Mail*
-
-A doctors' union has criticised NHS single-sex guidance and supported hospitals allowing biological males who identify as women onto female wards. The row follows renewed pressure on public bodies to respect the legal meaning of sex after the Supreme Court judgment.
-
-**⚖️ OUR CASE:** The Darlington Nurses were told to 'broaden their mindset' after objecting to sharing a changing room with a biological male identifying as a woman; Jennifer Melle also faces disciplinary action linked to compelled speech and sex-based language in the NHS.
-
-**Who this hits:** This affects women in hospital who expect intimate care, washing and recovery spaces to be genuinely female-only. It also affects nurses and doctors who may be told to ignore biological sex even when patients raise safeguarding, privacy or dignity concerns.
-
-**Angle:** Our line is that compassion for every patient must not mean abolishing women's privacy and safety. Viewers will understand what the Supreme Court ruling should mean in practice, and what questions to ask an NHS trust if single-sex spaces are being treated as optional.
-
-**Opening line:** "Could your hospital ward be single-sex in name only?"
-
-**Title:** *NHS single-sex wards: why doctors are still arguing over biological sex*
-
-### 3. [Isle of Man assisted suicide law receives Royal Assent](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYW9RTnM0LVpkWjBOdzd1LTVQem9RQ1A0eGlXeThHU21VcW5ENUZXcEFLZUNaV3pHc1A3UWhwZU5QOGFtVlMwZnlrU1ZiT3JGcVdRRHQ1U0hTZkJldGJiclRIQldndWlWU3hNRDJGZW1xWTJvR2NTbGNVeFVlQ2RTdEFmeFlSV1QtQkthSjJ2Z3g?oc=5)
-*End of life · Christian Action Research and Education*
-
-The Isle of Man's assisted suicide law has received Royal Assent, clearing the way for assisted dying to become legal on the island. It is a major development close to the UK mainland and will be watched by campaigners on both sides of the debate.
-
-**⚖️ OUR CASE:** Our cases involving Indi Gregory, Sudiksha Thirumalesh and Rashid Abbasi show how vulnerable patients and families can already be overruled in life-and-death medical decisions.
-
-**Who this hits:** This affects seriously ill and disabled people on the Isle of Man first, but it also affects families across the UK because campaigners will use this as a precedent. It raises practical questions about whether patients will be offered better care, or a quicker route to death.
-
-**Angle:** Our line is that assisted suicide changes the whole culture of medicine, especially for those who feel like a burden. Viewers will see why safeguards often sound reassuring on paper but can fail in real hospitals, care homes and family situations.
-
-**Opening line:** "Once assisted suicide is legal next door, what pressure comes next?"
-
-**Title:** *Isle of Man legalises assisted suicide: why this matters for UK families*
-
-### 4. [Lancaster University investigating marketing academic for blog criticism](https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGlqVWF1aVpHY2xrbGplNEh2UVRaVWVXNUhQWUxGWFdVZVFYUDJ0MG84elJVcm5GaXdVSW83Z0l4Zmtyb1BBWWFMOUpRWFFiTUVJTHBoZkdVMzdDZ3hrQk9Zb1hDX1ZUckJTZlBIVzdlVFNjTnMzcVBiSkhxa3VFU0trMkNaVEhIbVFrME1jRW5SLWpfTUtjUUZGMGJJYWRHcUE?oc=5)
-*Freedom of speech · Times Higher Education*
-
-Lancaster University is reportedly investigating a marketing academic over criticism made in a blog post. The case raises fresh questions about whether universities still protect robust debate, especially when comments offend powerful orthodoxies.
-
-**⚖️ OUR CASE:** Felix Ngole was expelled from a social work course over Facebook posts on biblical marriage, and Aaron Edwards was sacked as a theology lecturer after a tweet on human sexuality.
-
-**Who this hits:** This affects lecturers, students and professionals who write online and wonder whether one post could trigger an investigation. It also matters for parents paying university fees who expect education to involve debate, not ideological policing.
-
-**Angle:** Our line is that universities cannot claim to be places of inquiry while disciplining people for unpopular arguments. Viewers will understand the pattern: today's investigation may not be about Christian belief, but the same machinery is often used against Christians next.
-
-**Opening line:** "Can one blog post now put an academic career at risk?"
-
-**Title:** *Lancaster investigation: are universities still safe for free thought?*
-
-### 5. [New Zealand High Court strikes down puberty blocker ban](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW43SElka0hsZ2RieVJYY1NBYnlnaUpOUEc4dGxmWEUxUDdtWk1FeXc3QTc3Q0FyMExjeFE0NmpDVHJLdHdSX01SVjhvYXRRYWVZRHJWdXRGeGZQQlA0Q3luLWo0SEFMYnN1S0x4T05aYVpqQnMzb3lvdTdSLVQ5b19fLVpLYVd4U1RrM2lOZ01vY0hXT2xhaURGZUFkQkQ4?oc=5)
-*Gender · Los Angeles Blade*
-
-New Zealand's High Court has struck down a ban on puberty blockers, reopening a contested debate over medical treatment for gender-distressed children. Although this is not a UK ruling, it comes as Britain continues to respond to the Cass Review and the collapse of the old Tavistock model.
-
-**⚖️ OUR CASE:** Blessing Olubanjo has challenged Camden Council's celebration of the discredited Tavistock clinic, directly connecting this issue to public bodies promoting youth gender medicine despite safeguarding concerns.
-
-**Who this hits:** This affects parents of gender-distressed children who are being told different things by doctors, campaign groups, schools and courts. It also affects teachers and councillors who may be pressured to affirm medical pathways that are still deeply contested.
-
-**Angle:** Our line is that children need safeguarding, not ideology dressed up as healthcare. Viewers will understand why puberty blockers remain controversial internationally, and why parents should ask hard questions about evidence, consent and long-term harm.
-
-**Opening line:** "Why are courts reopening puberty blockers while parents are still asking safety questions?"
-
-**Title:** *Puberty blockers back in court: what parents should learn from New Zealand*
-
----
-*Nothing significant today: Christian freedoms, Secularism*
